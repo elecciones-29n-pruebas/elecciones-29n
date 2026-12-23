@@ -1,41 +1,39 @@
 {
  "encuestas": {
   "ok": true,
-  "hora": "2026-12-23T17:16:03+00:00",
-  "mensaje": "668 encuestas leídas, 1 nuevas",
-  "ultima_buena": "2026-12-23T17:16:03+00:00",
+  "hora": "2026-12-23T21:57:37+00:00",
+  "mensaje": "667 encuestas leídas, 0 nuevas",
+  "ultima_buena": "2026-12-23T21:57:37+00:00",
   "detalle": {
    "ignoradas": [],
    "apartadas": [],
    "corregidas": [],
    "conservadas": 664,
    "desdobladas": [],
-   "nuevas": [
-    "Ateneo del Dato/elDiario.es 2026-12-23"
-   ]
+   "nuevas": []
   }
  },
  "simulacion": {
   "ok": true,
-  "hora": "2026-12-23T17:16:49.176Z",
+  "hora": "2026-12-23T21:58:23.809Z",
   "mensaje": "10000 repeticiones, faltan -24 días",
-  "ultima_buena": "2026-12-23T17:16:49.176Z",
+  "ultima_buena": "2026-12-23T21:58:23.809Z",
   "detalle": {
    "partidos": 13
   }
  },
  "noticias": {
   "ok": true,
-  "hora": "2026-12-23T17:17:12+00:00",
-  "mensaje": "10 titulares del día, 82 por partido, 19 polémicas",
-  "ultima_buena": "2026-12-23T17:17:12+00:00",
+  "hora": "2026-12-23T21:58:51+00:00",
+  "mensaje": "10 titulares del día, 81 por partido, 18 polémicas",
+  "ultima_buena": "2026-12-23T21:58:51+00:00",
   "detalle": {
-   "medios": 17
+   "medios": 18
   }
  },
  "telegram": {
   "activo": false,
-  "hora": "2026-12-23T17:17:12+00:00"
+  "hora": "2026-12-23T21:58:51+00:00"
  },
  "avisado": {},
  "fiabilidad": {
