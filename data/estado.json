@@ -1,41 +1,39 @@
 {
  "encuestas": {
   "ok": true,
-  "hora": "2026-12-24T17:43:34+00:00",
-  "mensaje": "668 encuestas leídas, 1 nuevas",
-  "ultima_buena": "2026-12-24T17:43:34+00:00",
+  "hora": "2026-12-24T22:52:20+00:00",
+  "mensaje": "668 encuestas leídas, 0 nuevas",
+  "ultima_buena": "2026-12-24T22:52:20+00:00",
   "detalle": {
    "ignoradas": [],
    "apartadas": [],
    "corregidas": [],
    "conservadas": 664,
    "desdobladas": [],
-   "nuevas": [
-    "Target Point/El Debate 2026-12-18"
-   ]
+   "nuevas": []
   }
  },
  "simulacion": {
   "ok": true,
-  "hora": "2026-12-24T17:44:13.286Z",
+  "hora": "2026-12-24T22:52:55.042Z",
   "mensaje": "10000 repeticiones, faltan -25 días",
-  "ultima_buena": "2026-12-24T17:44:13.286Z",
+  "ultima_buena": "2026-12-24T22:52:55.042Z",
   "detalle": {
    "partidos": 13
   }
  },
  "noticias": {
   "ok": true,
-  "hora": "2026-12-24T17:44:40+00:00",
-  "mensaje": "10 titulares del día, 82 por partido, 19 polémicas",
-  "ultima_buena": "2026-12-24T17:44:40+00:00",
+  "hora": "2026-12-24T22:53:18+00:00",
+  "mensaje": "10 titulares del día, 82 por partido, 17 polémicas",
+  "ultima_buena": "2026-12-24T22:53:18+00:00",
   "detalle": {
    "medios": 18
   }
  },
  "telegram": {
   "activo": false,
-  "hora": "2026-12-24T17:44:40+00:00"
+  "hora": "2026-12-24T22:53:18+00:00"
  },
  "avisado": {},
  "fiabilidad": {
