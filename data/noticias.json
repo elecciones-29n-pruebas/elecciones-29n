@@ -1,26 +1,26 @@
 {
- "actualizado": "2026-12-25T17:44:51+00:00",
+ "actualizado": "2026-12-25T22:53:40+00:00",
  "generales": [
   {
-   "titulo": "Vox reacciona por primera vez al discurso de Felipe VI compartiendo sus palabras por las víctimas de Urda y Adamuz",
+   "titulo": "Mañueco reafirma el «compromiso» de Castilla y León con el «diálogo, la concordia y la convivencia»",
+   "enlace": "https://www.abc.es/espana/castilla-leon/manueco-reafirma-compromiso-castilla-leon-dialogo-concordia-20261225111615-nt.html",
+   "fuente": "ABC",
+   "fecha": "2026-12-25T23:08:11+01:00",
+   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/25/fernandez-manueco-ical-RdWwuPZDitrdMHIcPuWZb6H-1200x840@diario_abc.jpg"
+  },
+  {
+   "titulo": "La inédita contundencia de Felipe VI con la migración en su discurso de Navidad llega en plenas negociaciones del Vox de la prioridad nacional con PP",
+   "enlace": "https://www.lasexta.com/noticias/nacional/inedita-contundencia-felipe-migracion-discurso-navidad-llega-plenas-negociaciones-vox-prioridad-nacional_202612256b2ead2bca3ee244ee0ba208.html",
+   "fuente": "laSexta",
+   "fecha": "2026-12-25T18:51:39+01:00",
+   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/24/3FC215B1-BEB5-435E-974A-95DD7BC281C1/rey-felipe-discurso-navidad-2026_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+  },
+  {
+   "titulo": "Vox reacciona por primera vez al discurso de Felipe VI compartiendo sus palabras sobre Urda y Adamuz",
    "enlace": "https://www.eldiario.es/politica/vox-reacciona-primera-vez-discurso-felipe-vi-victimas-urda-adamuz_1_13759408.html",
    "fuente": "elDiario.es",
    "fecha": "2026-12-25T17:38:35+00:00",
    "imagen": "https://static.eldiario.es/clip/fdb7142f-3135-4d7d-b095-84ed1f5918eb_16-9-discover-aspect-ratio_default_0_x977y252.jpg"
-  },
-  {
-   "titulo": "Última hora política, en directo | Vox reacciona por primera vez al discurso del rey por las víctimas de Urda y Adamuz: \"No nos olvidamos en estas fechas de los que faltan\"",
-   "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
-   "fuente": "laSexta",
-   "fecha": "2026-12-25T17:30:17+01:00",
-   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/25/585DA9AC-8090-4CC9-AC24-CE24D08B184B/vox-reacciona-discurso-navidad-rey-felipe_96.jpg?crop=867,488,x0,y1&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-  },
-  {
-   "titulo": "De secretario de Companys a candidato de Fraga, las dos vidas de Josep Antoni Trabal",
-   "enlace": "https://www.abc.es/espana/cataluna/secretario-companys-candidato-fraga-dos-vidas-josep-20261224142015-nt.html",
-   "fuente": "ABC",
-   "fecha": "2026-12-25T16:24:58+01:00",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/24/image-R48zLrUiQAXMmw4SyYGGk5I-1200x840@diario_abc.png"
   },
   {
    "titulo": "Los ingenieros reclaman más técnicos cerca de los ministros y un pacto de Estado por las infraestructuras en España",
@@ -48,7 +48,7 @@
    "enlace": "https://www.elconfidencial.com/espana/cataluna/2026-12-25/puigdemont-espiritu-combativo-cataluna-1tna-1tps_4493936/",
    "fuente": "El Confidencial",
    "fecha": "2026-12-25T10:51:00+01:00",
-   "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798219813&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+   "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798237872&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
   },
   {
    "titulo": "Feijóo ve \"lúcido\" el discurso del Rey, Colau \"previsible\" y Ana Redondo \"lamenta\" que no hable de feminicidios",
@@ -75,18 +75,18 @@
  "partidos": {
   "PP": [
    {
-    "titulo": "PP y PSOE abrazan el mensaje del Rey",
-    "enlace": "https://www.abc.es/espana/casa-real/pp-aplaude-lucido-alegato-concordia-felipe-frente-20261225085413-nt.html",
-    "fuente": "ABC",
-    "fecha": "2026-12-25T18:23:22+01:00",
-    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/25/rey-kEK-U401053517660E1D-1200x840@diario_abc.JPG"
+    "titulo": "Última hora política, en directo | Antonio Sanz se descarta como ministro en el futuro Gobierno de Feijóo: \"No está en los planes\"",
+    "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-25T23:33:42+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2025/10/22/A5EA06F1-BE14-43A7-A308-FA3D8D9C148E/consejero-sanidad-presidencia-emergencias-junta-andalucia-antonio-sanz_96.jpg?crop=5472,3078,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "¿Tendrá Álvarez de Toledo tanta prisa por fiscalizar a los servicios de inteligencia como Feijóo por acceder a sus secretos?",
-    "enlace": "https://www.nuevatribuna.es/actualidad/geopolitica-corrupcion-kitchen-cayetana-prisa-fiscalizar-servicios-inteligencia-feijoo-secretos/20261224065616257724.html",
-    "fuente": "Nueva Tribuna",
-    "fecha": "2026-12-25T17:09:21+01:00",
-    "imagen": "https://www.nuevatribuna.es/media/nuevatribuna/images/2026/12/25/2026122501102494865.jpg"
+    "titulo": "Pérez Llorca pedirá a Feijóo más financiación «con las mismas palabras» que a Sánchez",
+    "enlace": "https://theobjective.com/espana/politica/2026-12-25/perez-llorca-feijoo-financiacion-mismas-palabras-sanchez/",
+    "fuente": "The Objective",
+    "fecha": "2026-12-25T18:34:06+00:00",
+    "imagen": "https://theobjective.com/wp-content/uploads/2026/12/pe-rez-llorca.jpg"
    },
    {
     "titulo": "La deuda pública que heredará Feijóo: 1,75 billones de euros, unos 35.045 euros por habitante",
@@ -116,11 +116,11 @@
   ],
   "PSOE": [
    {
-    "titulo": "PP y PSOE abrazan el mensaje del Rey",
-    "enlace": "https://www.abc.es/espana/casa-real/pp-aplaude-lucido-alegato-concordia-felipe-frente-20261225085413-nt.html",
-    "fuente": "ABC",
-    "fecha": "2026-12-25T18:23:22+01:00",
-    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/25/rey-kEK-U401053517660E1D-1200x840@diario_abc.JPG"
+    "titulo": "La Gestora del PSOE renuncia a la renovación del Tribunal Constitucional: “Será el nuevo líder del PSOE quien lo decida”",
+    "enlace": "https://okdiario.com/espana/gestora-del-psoe-renuncia-renovacion-del-tribunal-constitucional-sera-nuevo-lider-del-psoe-quien-lo-decida-21466001",
+    "fuente": "OKdiario",
+    "fecha": "2026-12-25T22:43:52+01:00",
+    "imagen": "https://okdiario.com/img/2024/10/08/tribunal-constitucional-pumpido.jpg"
    },
    {
     "titulo": "El PP y el PSOE cierran filas con el discurso del Rey",
@@ -136,6 +136,12 @@
     "fecha": "2026-12-25T12:54:43+00:00"
    },
    {
+    "titulo": "El PSOE respalda el discurso de Navidad de Felipe VI y reivindica el diálogo y el consenso",
+    "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZTV0T2U2M09qa0pSNGZoVGlaN1lGTFREc3RZZ2h4WmZxWlBkTFZOSjhZQ1IxcmRUNzdOdkFENGZVOXlybFl3TjZSY1ZlNnV1WXhHN1hOTUJaQlY2d21BNUtXaHFTbDh4bzRuT0Uzem9xWmRZU1BQeU1taWxhZTNjQ3c2b01kNDJZR0HSAY8BQVVfeXFMTXZtTWRSbkx1Z0gzM2VEaHZWU19kR0pfdGtfUUhVbTdGakFMLUIzTVFtMUJHd3FPd0ZmVml2UjVXNVF6Q3U2YVV1R3Q3SDU0MTNLSDRsZWdGWW1aMnBFSVJfYU03OWVoVXo4RzBjVzRZOC1Rc3hWLXZkZnJweUpDeWdzTlZ3UmpWT21IRWtDUUE?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-25T11:54:13+00:00"
+   },
+   {
     "titulo": "El PSOE valora positivamente el discurso del Rey y se suma a su deseo de \"avanzar en democracia\"",
     "enlace": "https://www.europapress.es/nacional/noticia-psoe-valora-positivamente-discurso-rey-suma-deseo-avanzar-democracia-20261225123816.html",
     "fuente": "Europa Press",
@@ -147,28 +153,22 @@
     "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSkdISlgxbEJiYmxNTDM2Y3BZa29KQk5vQ0xGLWdLeXJ4QXhCTlkweHpVMF9vVDFtNlBfakhHWmtjMDJlbHFiS3hGWDdGaF83SWU5WS1UWFVzQmVGaGFLNHZfVVI2c0J3and3TzRZNGh6RU1Nczh3QTZoY1NBM096aGFCN1d1RnZyWDlsRDFqZ2V1SGt3STZvTG9qVG5jQmFyZm1kUVJoV1JKWkdDcFRHVUpPNkY4Rl9LYUhFMlYtcHpZaE9McnVwRVZRNEVyalU?oc=5",
     "fuente": "Radio Buenos Aires AM 1350",
     "fecha": "2026-12-25T09:55:04+00:00"
-   },
-   {
-    "titulo": "Lastra se suma a la lista de dirigentes del PSOE que no se descartan para suceder a Sánchez",
-    "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMEVjaEFhYy15Sl90bE82SDBTcGI4WlNpNlRNcmdmdFI1eUs0LW5OTTVYdmF5NUppYS1RLTZURzZOT3FjcWtJcGZyNERHNElUSE1aR1lMZFZEUEZZeHBoVk5wOGVfMmhsdWV3bTlrTlg2VlM4WHRUX084STZJdmUxVWc1QdIBiAFBVV95cUxPdzB6Uy03Z1p1cHpaVktRSkdTR1NVb05VVUl5SlQwWndxM09QR2tOeXQ2QW9EcWlwMnB1MmRkMFZoZmdvQ1MxQWtBYlZTLUFfSVFGVDhXWW9TRGxSUks4VFFGc2hMWXljVnV3Z1YwdGZjYVhHVDAyTkFQNkFmd1FtSWl0MFVqY19C?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-24T12:56:02+00:00"
    }
   ],
   "Vox": [
+   {
+    "titulo": "La inédita contundencia de Felipe VI con la migración en su discurso de Navidad llega en plenas negociaciones del Vox de la prioridad nacional con PP",
+    "enlace": "https://www.lasexta.com/noticias/nacional/inedita-contundencia-felipe-migracion-discurso-navidad-llega-plenas-negociaciones-vox-prioridad-nacional_202612256b2ead2bca3ee244ee0ba208.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-25T18:51:39+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/24/3FC215B1-BEB5-435E-974A-95DD7BC281C1/rey-felipe-discurso-navidad-2026_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
    {
     "titulo": "Vox destaca el recuerdo del Rey a las víctimas de las tragedias de Adamuz y Urda: «No nos olvidamos de los que faltan»",
     "enlace": "https://okdiario.com/espana/vox-destaca-recuerdo-del-rey-victimas-tragedias-adamuz-urda-no-nos-olvidamos-que-faltan-21469919",
     "fuente": "OKdiario",
     "fecha": "2026-12-25T18:07:27+01:00",
     "imagen": "https://okdiario.com/img/2026/12/25/imagen_recortada-95.jpg"
-   },
-   {
-    "titulo": "Vox reacciona por primera vez al discurso de Felipe VI compartiendo sus palabras por las víctimas de Urda y Adamuz",
-    "enlace": "https://www.eldiario.es/politica/vox-reacciona-primera-vez-discurso-felipe-vi-victimas-urda-adamuz_1_13759408.html",
-    "fuente": "elDiario.es",
-    "fecha": "2026-12-25T17:38:35+00:00",
-    "imagen": "https://static.eldiario.es/clip/fdb7142f-3135-4d7d-b095-84ed1f5918eb_16-9-discover-aspect-ratio_default_0_x977y252.jpg"
    },
    {
     "titulo": "El PP y Vox impulsan un recorte de las subvenciones a los grupos del Congreso",
@@ -193,8 +193,8 @@
    },
    {
     "titulo": "Dos elecciones y un nuevo pacto entre PP y Vox marcan el año político en Castilla y León",
-    "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRmdJT25nNXNiU0cwSXJXUnpmZTd0ZWR1aUFVUDQtbF9QMWNSdzZINnRmQnhuR3FoRllYTlFyWGFxbXA3Qm9iaEx4M2pWdXZwVDhycGRJdXc5MnF4MVRrUGFHYVk0ZnYxOHhHeEFjUDBkbEtFNVZoazUySHF0X3pma0YwRGNVRkNMS2FDWm9VaW5nTjZlNkhuQkJCT1NneW9XYU5CTlZvY0xaNEVQT1ZOalZpVFg2azhhZVlNY2MtQVpfVHFLWmdSVjZKWXFJS0lEZE5j?oc=5",
-    "fuente": "Tribuna de Salamanca.",
+    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbU15VUVZcldOdUZ0NWQzV3FDQlctdTNCak9NWm1CTVdtaWQ1Y3Raa0dmc3Y1TW5RRXd6X0FJekxGeEl2U0o2bURMY2R6dkd4OGVmUk8ybVJhd3NCTklPbFktNnRjbndlVlVlTUVNeDBKZHhDTUp6TDgxeGg3RDNOV1Flc1RMa1ZtTm1BUFZwWUZPTGxiTFhMQ3lJSFI3T1RXbHNpNXczT0kxV01xRWh0SFpaTzBNS1N1M1laa1RWdDZyczRHcWktSF9od2phdw?oc=5",
+    "fuente": "Tribuna de Ávila.",
     "fecha": "2026-12-24T19:37:00+00:00"
    }
   ],
@@ -287,7 +287,7 @@
     "enlace": "https://www.elconfidencial.com/espana/cataluna/2026-12-25/puigdemont-espiritu-combativo-cataluna-1tna-1tps_4493936/",
     "fuente": "El Confidencial",
     "fecha": "2026-12-25T10:51:00+01:00",
-    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798219813&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798237872&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
    },
    {
     "titulo": "Junqueras (ERC) critica «la obsesión» contra el catalán de Álvarez de Toledo",
@@ -295,6 +295,12 @@
     "fuente": "The Objective",
     "fecha": "2026-12-25T09:27:21+00:00",
     "imagen": "https://theobjective.com/wp-content/uploads/2026/02/junqueras-irpf-presupuestos.jpg"
+   },
+   {
+    "titulo": "Ampliación | Junqueras critica la elección de Álvarez de Toledo por su postura ante el catalán",
+    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcTB2bExTRWhmOTVqTGJENnEzWG9pTm45bkZwa25FOW1VVEI1UmQ3U1ZfbE9rcXlTTm1Wa2hzU3lOUjJKRUJhYi1LdEw3d20ybEJxaDNNV1dfUkdBZXNwWk5JLVBwTE1SVXcxZXZfeXRxcWlKa0lwd3dUZXpKbmtDR3d0OXB2aGJPZnlGYmpQYlJCVnB6RzUwLXprZEk1SDhmNU5iNUl6ZFljQlJFdlFuci01NDNoZnVQMlktNXdwYlVLSi1Xb2fSAcsBQVVfeXFMUHNXbWJZYm52MURTSm16UWdRcFVsdGtIWEUxV0xuZjh2bDkzSGUxb3lXMEhacDZ6MHRCSjNYNW9GWmxPX0hVLUhoT1NWUTRRcUxMNWRBN045UmNOSW5EYjEwX00wUU9nWDgtYmRtWG5RQ0RhUTBaYm9oN0U2dkdlaGRZdElDUDV0ZTYzT1dKRnRMTHdNSDdmOWtRQlVCc2Q2MWlsaW5heWVpNDZvZDlmRVpOYkl5bFBNbFJhVW5iakhXaTVHYVB2b0RGWUU?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-25T08:56:27+00:00"
    },
    {
     "titulo": "Junqueras critica la elección de Álvarez de Toledo para presidir el Congreso",
@@ -307,15 +313,15 @@
     "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR3kwUThqWDVMeGw2TkdSZGxaMHdreDV3eGw2dUtBVHRJYU04a0tUM19WQ3EzVGx1QjZsWHF6dVhKbzR2MlVjLXI1OUNMTjlhTnNWTjk4enJsS1hpSTRjVWs0TXdRcnRjNmRYVG1DTTEzU005cVlFSFU1WHdvSHo1NXhJQVZGTy04eERFOWtreHRWS2ItMEp1T01uUDFBckp3X1NrbUZ2OWhIbWpPRmhxTlFWOFEtOVgzT3ZTaThqbFBHaDlSNUHSAcsBQVVfeXFMT0hKeVVjMzRXTnNia0p6dHNxZi1HQ3NMbWlQdWNka0lHYm0wRHplYU8yNjAzaFRwVzZtWkZjeUhuLVNmRXZHNlRTSEZ0TGtTVlE0RzV0cy1VVXJXQ2x4a3F2ZVRKeW5UNk1EYU8xaUU1a1dnR0JlVFlrTFpyNG5FdGU4V0trNTQ1Ql9Eemw4UjdqZW02c0xZTGFKRi1LcE9vTHFxVXBQckxwbFhHSTlsdlY5VXdsSHFvMnVPXzBhN21MV0JFWFlrR2hta0E?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-24T12:48:26+00:00"
-   },
-   {
-    "titulo": "Adelante Andalucía, EH Bildu, ERC, Junts y BNG no acudirán a las consultas del Rey",
-    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRExoQlBLLUFTdFFiZV9mRzJzeE5QaWw0QVF0SUg1eEFxZF9TR3pVWG1OTHY4YklBYmtuRnVhRXFOZlVsSUhqT29IMUdfOXhaY2Fkb1JvcVNteEdpbnhad1pic0ZtcWhScmwxdGlYd2Q5bEg5SklGZ24tazEtZjZ4OGI2dGVLNFJFa25yWGNTTG1GaC1MLUJydDFyMVBiRDFwRjNsTTZWN0l0NHE5eXJSa1NHNDXSAboBQVVfeXFMTzgzWmlRSVBZclUzRnMtd3NpbmE1VWRxR3lqYzI5NlVIb1FxUEdDazdiYkRacXFmTGlwT2g3aTJzcG9XMXFReTI2RmhoaUhRLVBlLTVWNHMwYzFTMmNpTDNnTGt0SmRKcTF6YWFBYWJYVHpweWN2TzgtWkNvRzUxeE9FTFFkSHZhVmhLSWpvX0Z2OF93b3ZhZTFSWmhDd19PMTZiRThmT1NzUXZBTXJqRk02N0FBc20yX1NR?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-24T11:46:27+00:00"
    }
   ],
   "Junts": [
+   {
+    "titulo": "Carles Puigdemont participa en la tradicional ofrenda al expresident Francesc Macià",
+    "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaktIdnRONGtKZ0ZRekcxMTc4SHlKUVZOUVJXQ0NtTWJnOWN2b3VibWdMdWhLZEhRQmRTMkllS1BGazNaS1MzZ3ltM3lNSE9HUzltZUxuQlpFOHNKaTZuYUNfS3ktSU5nX1JfaFFpT0RfZTdIcWE1VkNxamFTS09ydjhWMGZTaTUwLUQ3Q3Vhb0JFX25ib0F0UW9iNWpsZ0VL0gGmAUFVX3lxTFB3b1ZSQWROZFdIS2MtamxuQ0s4MVRGaWJkczlwV245enRtUU90eUJoZHZ0YXo2UUZQWjF4ZVktVE9sNFp4bnlxeDdoZHlwdDY3ZXVyM1ZmcGtZQ0I4ODhpWDdkVFpTb1FBeFprN19ZUTJPWno5Mmc1bUlkbVI3d0FjVWppS3d6OUZ0emxuWVNxQ1RQY3UwR3o0Y2FpNVJobi1Jei1XeHc?oc=5",
+    "fuente": "La Nueva España",
+    "fecha": "2026-12-25T18:35:42+00:00"
+   },
    {
     "titulo": "Puigdemont arremete contra Cayetana Álvarez de Toledo: «Hay que plantar cara a los nuevos duques de Alba»",
     "enlace": "https://www.abc.es/espana/cataluna/puigdemont-arremete-cayetana-alvarez-toledo-plantar-cara-20261225121258-nt.html",
@@ -328,7 +334,7 @@
     "enlace": "https://www.elconfidencial.com/espana/cataluna/2026-12-25/puigdemont-espiritu-combativo-cataluna-1tna-1tps_4493936/",
     "fuente": "El Confidencial",
     "fecha": "2026-12-25T10:51:00+01:00",
-    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798219813&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
+    "imagen": "https://sb.scorecardresearch.com/b?c1=2&c2=7215267&ns__t=1798237872&ns_c=UTF-8&c8=Espa%C3%B1a&c7=https%3A%2F%2Frss.elconfidencial.com%2Fespana%2F&c9=https%3A%2F%2Fwww.elconfidencial.com%2F"
    },
    {
     "titulo": "Puigdemont invoca el “espíritu combativo” de Macià para “plantar cara a los herederos de los duques de Alba” en el Congreso",
@@ -349,12 +355,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM1BXaDlZWnVGczdvcHlYa1hLaEg3eFNJNHdqZlVoX25PZFBiUFloalN2TkRtb2g2QW5KU2FaTi1GUWY5dFBIVzNWSnNWM0JoMl9jSXk2S0dVLXJxN3Vkc0E4WFlCVkdST3N4V0lCV25ZTDFmdTJSbnA1b1NfeDczdGNmTXJ5emE3X3F1LXRqTGxIRHg1bWVVVzVFbVU5ZE1YMmRUYnBlaTVXZnJubjZQUkFWeGYzQjZqWkFV0gHAAUFVX3lxTE90SElzNGJzUjdrRUZqcW9CZVVsVU1GbjZKbUF6MTNiNWh1VTZTQVdXTUEwcHdqbkxDQWFpYnFlNjF1UGFRLUdmLUVVX0NhWTk2WUJWRVdoWjFZVUpGTXE2MkhtV0dNODItbmFXaHZoSW50ektJRXNtcFpSRy1qSndPeDFVTndNdXdoeUZjU01vWExMVjVOS2dzTTZYVHUzMENIdkxaNkkyVVE0QjV3YTBBYjNSX2NyX0Z1UW5HLThmUA?oc=5",
     "fuente": "Crónica Global",
     "fecha": "2026-12-25T09:40:01+00:00"
-   },
-   {
-    "titulo": "Puigdemont invoca a Macià y pide a las instituciones catalanas ser ‘dignas de Catalunya’",
-    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ0lBOVhOaGI5a0M4b0hKU2RyeUVvTlVsaGFaWkhYUkRwdkZOU0JqLV9sUFhkRzEySGFGNm9iQ0tjSm50Vk9VVEEtN0lIRER0X0t1WGJzZW5nVjRobkZGVllydlhYcmRnODBVbThWYURueHNtejdJaGNPR3F3WFlXbnZTdFVFaVlGLVcxYjBzTEpaQm5ldGVJVVkwTFFmSkN3WG5fOXFfVUFrakRtTmEtWFlRVUtjN014T2ZYRkpn0gHDAUFVX3lxTE5QQjBwTTZDMWtuQTVNTkxkSHFxeEZUQnlwQWtDUzJfU0dNdmZMMzJzV1pwUjBzcWxBaWRtc2FuSFhkaFlHRkV0N3JtOGRoRThYcXBrd09VVkpISmc0d011Q0RFaXBMNGszeWwtWno2QVpad1FUSlIzNm43cWhJX3NGUFBLejg5aV9HX19hX2g3Tmt3SkM3czRoOUxZc1VvSXdVWDFlNklZUDliaWRaOXVmcEYzM2Z2R3FoTkFueGpWTDFyRQ?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-25T08:18:25+00:00"
    }
   ],
   "Bildu": [
@@ -390,13 +390,19 @@
     "fecha": "2026-12-24T10:15:00+00:00"
    },
    {
-    "titulo": "Las subvenciones electorales a Bildu vuelven a dividir al Tribunal de Cuentas, con un voto particular",
-    "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMjNMeTVfdGJ5WVNCSUdidk5wdnNRUVc5NV9CTFhmR1hJRnd5S3gyRi1XZkZFVy1kU0lFSlFEdEVHLUN3SW4zblBnWHdKTHk2RjZPQkpwaklicjlpMThmOTJldk5WS2tRc01QZHJ3VkFhMEc5YWZkaExHNVQ0YkhzV0JVUGxWR3FMdFZhZUpoNjlnODJRVFBRRTdVdkRUMkpVQmc2cGtiWC1mSGxJT2FvQjAxQzhNaXpxOWM5WXVBMWRLYjZNOE95SGkwLWtrME9RQXdxYkdDR01pWXFpZG1mVTNzMEozd3PSAYICQVVfeXFMTWlBcEtRZXJGem1LbG9HNGstVHBkb3dncTlpZ0ZKSmtfRVlKSWpEZW14cDltSXdXR3YtQjZNV2MzMHkxa2VXd2F0S3BySnpnMnY2elAxbm8xaVZmemU2YTZ3NGRYbnhTX1d4eVZ0UVBEd3hZRlhVZGpGTjlRODF2bDI1RjhTNXFjTkdJQjNZRjl0WXUweE4tLWZoZEhCdFNsaWw4bjNZdElDTUpjOGlsYnFwYnpPOUNiVFlhXzZQck5kdVF5bGF1enlfVUNfTG5wdHczUzI1RUVzWXI4M2t3SGp5d1cxWEN3ajFfS0FEUGItNnZEYVBCLTBvUFVRT3ZTbkFR?oc=5",
-    "fuente": "Infobae",
-    "fecha": "2026-12-24T09:46:00+00:00"
+    "titulo": "El Tribunal de Cuentas deja fuera de su plan de 2027 el informe sobre las subvenciones a EH Bildu",
+    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTklyb0R2SzRJU3VLRnIzYVJta3ZSMnNRa3dsc3FYYmZPUFNhVmNuUnBDU1NSRjZpV1dOZHFzZFdDZDlObktNRnE1S0JRZWtQVEFNVHJ6cGUtWTZiWjNfYlVobkc2anhUSTBHRGpRRWZ5SFdzbXY4X1hEanNhZDRRVGZXMlItSHV1YVlwOGlJLWZWbXVWNjh2ZU5iVmFRZXdRVXJhS2c4OTE2TDMwdU1GemhOWjJkMUxvcDVWdGJBRHo3M3N6QWMzV1JwOVRmTlpC?oc=5",
+    "fuente": "Revista Capital",
+    "fecha": "2026-12-24T10:10:00+00:00"
    }
   ],
   "PNV": [
+   {
+    "titulo": "El PNV carga contra el rey porque se “olvida” del derecho a decidir de Euskadi",
+    "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN2JtRWp6TjktcVdTMUN2TjlZb0lGYmgxLWFfc3ZacEZVbzFHYnpZeFJ6THEzdHEtMG02V1BrSjVvMUd1UkhDTUVnNXJsRXlDbDhwTmdHaDlDLWkxejlrVUtmUWhuZTdEYWJfU1JWMGdsMVF4ZG92U0tXczY0RVpmVk02d0xIb1p6WVJHR2Z1X3lES1hUNkVoMW9icmvSAaIBQVVfeXFMT1NVOU4zUzRXZGVJUDkxZ3ZTQ1hOWmRHdVRDRXlqM0YtRmJobmNTNGd2azBuTndFSkdaNHhlcG1tOExhSUFBV0VHRWZwVXg4WFIzdVc4VF9jZ0pNM2w4MWVEVzFmVml0TzF6bnRYVmFqOHpjNlRYSVQtalZPODlaVFRLTmRzclpRZXphTEdZWnRzTHhuSWpSWnNPaXBmSmEtLVRn?oc=5",
+    "fuente": "Noticias de Navarra",
+    "fecha": "2026-12-25T18:01:06+00:00"
+   },
    {
     "titulo": "PNV señala que el Rey omite \"reconocer el derecho a decidir de Euskadi\"",
     "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVzI1X1Y2SHUtQ2VKQXJyb1JNN2d3TkFFYjc4WU84UTBTYlRUUHRkbXpvRW1EU3pnNG1yWE9MV1NYRFpWdHB4OU9ETHk1cTRxcVhKWFAzOFNxSUFzQ3Zta0p4N2U2OTNEeHRLaEhKMGFHc05KVGZPNEp1U1NqeWU5TzdqOFlqdUJFX3NqVnlMWHBZcENjSDFpOFNNNnNiMVBjcWMxbVNzRDJzTnV4d3p3dTROUGIwdk5PUkN0ZDJKZ0VvNE14WjJpa3BISmQ5ZDRNRnBOTXNfRElxQdIB3wFBVV95cUxOYnhfNVB4dWx5T1c3QkU0bDJrd21PQ0pMX0VmNkxzWGhXc0JSWlB0SGdUU0lEMGF4MFVVaWdOR0RGc2FVNEdlMHVIS1NRaTRVaTZ4dnpwYlgxVHVjVklmU3RWbHlJMjV0ODA2aHk4czZveTdmNVZ1YkNhTlJLOGRpVlhtMXhXSlBEUnFLc3lMNm9tN2VyUGRJNmhzTndwbmFRZEszYkI4ZkhUQUVLUm9rZy0tRklKdFdkcTJwbkZFYjR1UVAwdEVNM2drZjlSRHdPZ0cyaFUxdDRqNW52SW9F?oc=5",
@@ -405,8 +411,8 @@
    },
    {
     "titulo": "El PNV, crítico con el mensaje del rey: \"Lo de siempre\"",
-    "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaUJrQ3hvYjV3QmFVaE5fbk96c3FBeUhZaXFiWkpDUUUzZTJWNGVvaGdpTk5RdC1leFN0dDNXeUpxZ3E3dUEzc0hPdEczSERkbXpYcTBnSDhmd2FZU0twT25nU1dlVjdPQ3J2dWM1V2ltd1ZScmlQX2pRRXRESTlobzZxVGtjbXJTNGpLRWd5MGdfVVREQlHSAZsBQVVfeXFMUHE0ZGRlWElzeWVDLXVMWGs4YjlPUVVaRDAzVUlhRkY1bnBOc3k3dTFLRktaUGJrSGtnSHkxeEdPeEp4VTBKUlJ0bFg0OFVGajRZOGJRZ25Wd2JYTEhIajJRcmhLc09XZDJLbXZJelJEUFoxTVBVNVE4ZHgxaU9TZV91R1ZCYjFOU2NRNFZRSmZqT2o1cnE2LVpDMzg?oc=5",
-    "fuente": "Noticias de Navarra",
+    "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTmhob3hKb24zampOLTVRMjBpNFdlQkpJRGxLUUx6ZWI3bVoyVFNQRGltX0xiWExZNHplelhMakFKVVhLVjRSdDl4QlBPeXRGYmdLS2ZCbGZ5VjhFSE96ZDZ5aS1fdnExaWNBV2VueHNuTEkxWjhXUnFzSnJTbmxnV1Y2bWFCTG54bjBpcmdpTlB3bmJiR0FB0gGcAUFVX3lxTE5iamozUy1PeUFTX1lBZnNka2ZOeTJJTFlUWVBibXFsTmtPWlp6NHVCRXlGX2pnUTlJWHFxcHZNM3JGRHNKS0NENE83OTlPY1dKMUt6TGRNWkh0MXZ5QjNCQUJkWEZMUkg1X21rdk01TXQzM1hWLU1nVDA5Mkd4VjRKVThoTFFLOTI5M1U0U01laUZDamxuOW44UzZXVg?oc=5",
+    "fuente": "Noticias de Gipuzkoa",
     "fecha": "2026-12-25T10:31:13+00:00"
    },
    {
@@ -427,15 +433,15 @@
     "fuente": "Europa Press",
     "fecha": "2026-12-25T10:20:11+00:00",
     "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261225112011_120.jpg"
-   },
-   {
-    "titulo": "El historiador Pedro Chacón pide a PP y Vox recuperar el palacete del PNV: \"Solo hace falta voluntad política\"",
-    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTFZOd3llNU9sMi00dUFNNWNBYWZteUpOajVkV2ZfUGJEcUlOSVdBbkJPLW90dzVrNmFBUjhvQ3NHWFZDWTN2dTRLV2QzZ1Zic0RORFhUakpCUU9iTHpiQWY5cjNTczZLVUhxTTd2S09WTjgxa1ZKVXBvU0diS0dITnltSXF4MXFxY3pnOVZEMjBkYW9RM3ZkaGtkaVRMX19SZTRlTVFIVEh1Q2J1SkZiWFptVQ?oc=5",
-    "fuente": "El Confidencial",
-    "fecha": "2026-12-25T04:00:00+00:00"
    }
   ],
   "BNG": [
+   {
+    "titulo": "El BNG critica el mensaje del Rey en Navidad y Besteiro discrepa del PSOE mientras el PP reivindica sintonía",
+    "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00UDVvRzNNS3MwY2diNUdBMG1hbUhHbkc2cjRpdjV2aXp2TUFyOGh5YXVWbVRBdVQ2UEhWb0xDZnVEeC1ZOFpTbC1qaWFyUGVXelJDQzZBRjJFaU9MaFUwV1N3WlQ0WlFrZXB4STdGLU9GN19wUi00ZHNPaklqQQ?oc=5",
+    "fuente": "www.moncloa.com",
+    "fecha": "2026-12-25T16:57:00+00:00"
+   },
    {
     "titulo": "El BNG critica \"el abrazo de Felipe VI a la ola reaccionaria\" durante su discurso",
     "enlace": "https://www.europapress.es/galicia/noticia-bng-critica-abrazo-felipe-vi-ola-reaccionaria-discurso-20261225100736.html",
@@ -449,12 +455,6 @@
     "fuente": "El Debate",
     "fecha": "2026-12-24T17:08:37+01:00",
     "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2025/08/23/68a9ce4a8c51c.r_d.1005-505-0.jpeg"
-   },
-   {
-    "titulo": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey en la ronda de consultas",
-    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzYzVTEzMXpuRGxUSmhMLXFmR2F1ZTlnRU5BS3ZEdjBBc2RHQllBTFF5SlNHa0tqdjRfdjZvR1ZaZXQyaXZNR1B6VjRBTnpBME9QcjRIeHhyeE9wUXhvVlRvNlprekc4c3gySkdFVjFScnBpeHpTYjh6Ymt6aG40Rk52bkM5TERFTTJhZTFuekRaQ2dMYmpFWTl6emVCSjN2RENXVkNjYWfSAa4BQVVfeXFMT3ctRXB6NlBPdHU4ZlpVbG9kT0lWcmlfR0FjUFgwWXk5Rk5NeXVoR0Y2NTY3ZjIya1RrcVM2eE9neG83YXpkNGVLNl9yOEM4QllWWjRzc3prOG8yQ1AtdC1RU1l5cjJjQmdkYWl0WnYwRU83ODU3Q0FfTmNaMHdEVEp3YmthZVZhOTVHd2hraEpxWE0zaDMxZ2VWQUVSMmVUeWd6bEloRk9VZVctRGJ3?oc=5",
-    "fuente": "The Objective",
-    "fecha": "2026-12-24T12:22:45+00:00"
    },
    {
     "titulo": "El BNG no acudirá a las consultas con el Rey al igual que otros partidos",
@@ -722,6 +722,12 @@
   ],
   "SALF": [
    {
+    "titulo": "¿«La Policía Nacional detiene a tres personas por presunta financiación ilegal del partido SALF de Alvise Pérez tras una operación abierta del Tribunal Supremo»? · La Buloteca · Maldita.es",
+    "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcVRST1ZQNnQzNkVDbkt5TFhSRG9KaUVhT1N6Xy15VFdqTXg3dzhaQzVZbDRhb0c4SkRGSlViLU1SclBMejlWZjJmZXQzZ0dOelZnVkVvU2gxRWhFQm4yQlFVbGFReVNKYjhBaGN4TERucXl0NkJiVmdvaVZVelZqNHBkV213X2ljOFhydlJ4VDc0YWdnbGpBempBZVpSRjlJbVRTV2xfWFdwcE55OU1Cam9wNFZtQ3YxQmYyMVRIQmJKTnRhSXBrRFpWVC1NaGVoemtPcnppeFp6Qk9lVWRhQW1xR1FyRllJS0N2NEVCeExmTlJaYll5NWxsa3BJdWYweEVGQl9JWFpHV180ZHRDcTFPRWttU1NsUmdF?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-12-18T14:10:42+00:00"
+   },
+   {
     "titulo": "¿«Se Acabó la Fiesta (SALF), el partido de Alvise Pérez, firmó en 2026 un compromiso con la Federación Andaluza de Caza después de asegurar que nunca apoyaría iniciativas basadas en la crueldad animal»? · La Buloteca · Maldita.es",
     "enlace": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQSmNVWDlJLWE0TnZzTXVWVmx1bTgwNHVpOUc3WWdxRXV3aW1hSFc1b05lZkpldExtVVh6QTFNMGFCOEZpM0pHUF81TVRYZmJsYWVVeVRLZWtBUUl3MmJHek9mZWpkZ1RBZzN4QnkyRnlwRkY0cDlYdlg0cHpTTFFhTUU1bUY4QVR0SUx1YjhsN0Q1NGl2SEZMUXVxQ2l6bDZ6a2MwTVB5Ui1ndHVFVVFwV25LM293YmpNdHBaak5NWUpnUTJGcHRhVV8ydWJzenlZQkJINy1qMWtGaHE5eXRLWkJYN0s2blRxMlpkWVhVX0ZLR284YUFHNFdlNElxY1dQYXktNGZTdkNwLXJYY3lIUmQtUERVSU5kbG04dy00SE9sM2pwVlN3Z3BaaTczbVRyTHhMblBfRWhUVGZ4MGNQaWxieENXUldaczZqRw?oc=5",
     "fuente": "Maldita.es",
@@ -844,6 +850,13 @@
    "partido": "PSOE"
   },
   {
+   "titulo": "La Guardia Civil investiga las pintadas de Vox en Tales",
+   "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZzJfVmt3b1pFX1RSRDdUZjh5WmtCaWljU1JSblE3WGdvZHZCd2Vfb2pYNklBWHVKNmtFazFwMHFDdlpTcTBsclF6UmhCTW5VNFQ3cW5ULTZJU3JHMGs0NDZJeTViY2psWWNsOFlwbVhnd3BiMFdWbEhIeHl0blhjU1Z1U2w0TFAyV1FsSWJKYUM?oc=5",
+   "fuente": "Noticias Ciudadanas",
+   "fecha": "2026-12-24T12:17:00+00:00",
+   "partido": "Vox"
+  },
+  {
    "titulo": "El entorno de Buxadé se fija en el precedente de Le Pen ante la investigación judicial a Vox",
    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbWdXeWw0MlJ0RkRFaGtHNTJSXzVtMzUwNWdFN3N0X0d6X294V29WeVMzWDRYWDBOdlJZN1VTLVR1TFFaaG9jNTQ2QzdkdXVWZmk4djdlQmdnc1BGaWx6d0t1d2xhbWxpRmdDMDJuMDhfT3J2Z3N6bnd1SUt4MVFRMnI4TS1LQ2F6TWg5QzFMZWJTc0xXWkh3ZWFtRTNDU05ybkJadWJVUm82YmVkQl9FYVZvMDlSeHVTVUdqMkJXZmpEb2JlVnpWQUxJc3ZmQjky0gHWAUFVX3lxTE1xa3l5eVdXQm9tN0xUR3F5WWEtdGJlam1CTFE2b0dsWFZTczBCQzJsU3AxV1MxeEFKcGJNZ05HRXc2TW1laG14cFZPbGFlc1BURW0zQ1RtMGhEbVA2cVJmYS0xaGRXYnJ4OVNSU2hxMzdRSDZYQ3BiWUlJcllxcHAtWjhlQVhBajNIdTBmN09fTWtUWHhDVUh6d212NzhXbS1yQWgtUTdidXo4NTctM091TE41RklKREJUdHRXRE1NUE5OWDhNbVZMNldfN2lVZDdsRmc2a2c?oc=5",
    "fuente": "Confidencial Digital",
@@ -893,13 +906,6 @@
    "partido": "Vox"
   },
   {
-   "titulo": "La Fiscalía denuncia al exlíder de Vox en Murcia por presunto delito de odio en Torre Pacheco",
-   "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9id0xYQ2huSldkd0g0aldLY2lRUjRCZWdWdVdHdVc5UGtPRU1CTHNBZGxNd3dpc2FJajVoRHkxR0s1LXYySHpVZS15R1lna0NfRWx5X2hNeUEwbkVUZnFZLUxzWWNSYWo2U1ZPMUpxUENQeFJVUDctcjJfVE9GWVXSAYQBQVVfeXFMUEhIV01PZW1yUzJjV0tWYVIzY3RRQUdsdVVvdFRtR0taaDVsaXlMM0d6TzZfVFpTSldpNjlzaGlFb0lfNXhGN1hVS3ZZWk0tRm9oS0lBMkRWZTlvelAtMlhGdzNXakxLQnNJWWRWWF9MY0FaYmdVbWpBdmdmVVNzZ3Y1RmVV?oc=5",
-   "fuente": "Diario de Avisos",
-   "fecha": "2026-12-23T16:34:30+00:00",
-   "partido": "Vox"
-  },
-  {
    "titulo": "El Tribunal Constitucional ampara al PSOE y da un nuevo varapalo a Ayuso por el veto sistemático a investigar Madrid Network",
    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaS1OUmRPa1JacTNYRVlYZ21lWWg4N0Q2RWM3b0dJaXNTZmNXUGxjbUxxZnQ4dWVKcjBrUWY3R0ItbHFCVGRrUmttOUdUdWxkLWdlUzl0MnFPelJBQXl2M1cxV2RSRGVOXzRIRzdVN1VqRjBTcWVFcVpDRHRwN1hibktfYXhDVExoTWlvcG9wdHNkdnhHdXJ2Zk83M082T0tzS096MFgwT0RQUkV2aE0yY2lGa3BTYUJlRU9uSGJoMHVsWTVxa2xSRDFoQWNSNFFtVGMwT2VHbmFqY2ZxYTNDbXpXOXRQM0xmYjJV0gHwAUFVX3lxTE9Md3FCbkxCLXV6bUN6Zm5EaDctYkxUT0xNMVI0Yk5MWTNJa3JUY2JMUG5TNEpjUF85cTBMd3I5UzFuYk9CZV9mTEVUaUJJX0pLS0RpR01BVjBJUGVnNmdyU1BCYzlBZGFpcHh3X2xKc0MwbnFUNjZuamZIX25Sa0p2STg5Z19uYUxldE1ZSnZSVUt5MW52clJrVzdaV3B2V1pIZ0Zjb3hMRnhuY2hFVUhaNV9LNWltc2RzQWVETkp0SUQ0YkNqek9zSmQtWnhyVzJMVWIxaG9yNnVFaUMydEI5WEJJLWRfbnllblpZMHVJZQ?oc=5",
    "fuente": "Elplural.com",
@@ -912,13 +918,6 @@
    "fuente": "ESdiario",
    "fecha": "2026-12-22T06:28:54+00:00",
    "partido": "PP"
-  },
-  {
-   "titulo": "La última decisión polémica de Pedro Sánchez: indulta al fiscal Álvaro García Ortiz, condenado por la Justicia",
-   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeGFWSk41LVdZVWRPSXR4X3hhekxLbk9kaVJxSmlEbzVyRERjNURQc1BlYU9TZlBYOWt4aVlxcWlObmQ2MzM4X2N0TlY4VmNCc1BlRnBNSzZOcWFJTDFHVl81WWRsUHBlX2l3cjE4aWg3bGNGaUZ5eDh4SWhwdTF2Vm9RSUE4bTBiLTBiMnRNM1pMdmF0dHQ3RlBPTW1lVURlUWVwMUNkRmtTd21IcjM0aHgtR1FCQ3NvcjBNUXlSSGE2UlpYWlk2YTR0eHlodXVpbEtQbE5FNnVuRWcxUFJrWkRSb9IB6AFBVV95cUxNUVBKYXNQak5UTlRtVTc2UEdxMTBOZExpRnlJMHgxY2VKYmdYY0NodkVURDVlcy1wclJScWF5T29vVWFxSVpEX3lNdGl6U0NXQ2JlMzNzQjlQdFdZc2dObkhqclVXc01PSWtEOG51ZGRZUWdWaGw2VFJWdFNtZ2VJcFZURElJSml5ck4xRDZ0TDdEdG82NTk4WTVVaXhtcGtOMjZ6S0NwbmxfVjhReWh2VlhHeDFWYmFPeEs0SElBdFNnaVVpLWRoRkpoekdCNktFNzhPbHJVb1hEREc2ZF9vS0N6eExwMnp1?oc=5",
-   "fuente": "El Observador",
-   "fecha": "2026-12-21T10:46:00+00:00",
-   "partido": "PSOE"
   },
   {
    "titulo": "La Navidad de VOX y SALF: Fiscalía Europea y carbón para Abascal y Alvise",
@@ -939,13 +938,6 @@
    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcUxESV9jWFl4LUZvWC1XZWdybE9zeVUtS282cTNkZEJNZ0hYM1BuNzdsMzdoTTVjUmpJRk1wQms4RWVVYV9WOEFCaUF6aE9vMGlYSWJWTVJqbHg4eWs3bmFwTm9Jd003WFRGRW51U3RPY3RoandxclNuZmNGNjhjemdQRlBoVmhFazJRNUtEeElsMThRUTNOUXR2NmJvUzRNQkNuS0dSRVV4MThXVUZTUlpvODVGd3hSTUI1eXo5Tmp0Z9IBxwFBVV95cUxQNGMtZnk0Q29zS2lORFhqNWU1UGtfM0xnU0k4blBEQ3Ntamt1eVNKc3NlM2NSYW1rZWZqUGZ0ejgtbHc0UUhYU2FybGh2OThSbVctT0R2d2I5dno2Y2MyYVRMZGFpNlFacURza3oyeGViOXMtWUdUMlBNNkw4OFpScEY5c0hTU05nUWloQ3BFRFlHT3NObGlXTlNvQ08xbkNncHYzUW5fbkVRRGNtdTB5b3ZsVjI1ZGRRc1d0eHlicUhDU2hCMmgw?oc=5",
    "fuente": "Elplural.com",
    "fecha": "2026-12-19T05:00:00+00:00",
-   "partido": "SALF"
-  },
-  {
-   "titulo": "Ramón Espinar se suma a las burlas contra Alvise tras las detenciones por financiación ilegal: \"Todos entran en política para hacerse ricos\"",
-   "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONmNRQXFlMXZzSUZmQnZzQ29INlBybVVMYmVEM3EyMEJQOXYzSkV4NGl0ZHZsRHZJMFR3Z0ZVTzVIV2dqbXFkUHRTMmlFcVRmOGRBZDRsc3NVWHVIVENuOGREc1piblhoWDdTenBRM09Lc05PandXeHNNMkQ3ZWJqWFBHT3VmUmFhb2hlMjNrRHFOckltMFRNZ0pLRjJoZWRwTDNTdi0weVplelJ6N1kzT1Rma2RPVXE4aE10WEFxUlNWaDdJSkRlZE9lNzBCd1hYZWxtMzlwa20zcUhjOEtabTREY0tqeGN2c0pMUWQ0Tjk0Sl9Fc1ZiYXh0NjbSAZACQVVfeXFMUGh0SWhOX2d1ZVJXWFl1VXVzRmNPdEp4S25LRzRNOVhaSTRSUzRBUldVa2k3NXFqZW5QMjVheHhpVE1VZy10VEVQTHFuU056Z21vMTgzVGN0a0Q4OVVScE40TXlHTGs3d0JLdXN2TWptM0JaYjlocUN3R3pEMTFGNXlWWnJZUXhwNElhc3A2RGhMYV8ydDc3VmFNSXRMYzA5N05aQV93Rm9kLXJ2OXBTVTJxS3Qwcmo5SzJ3ZEJKMUx3S1ZXTHVUbnZCUUd3MHA1eTlVbmVIc0hCSWp0emNab1hXcFJZYnA5NVBjQ1NNLVRuZVhlWGhGRExFZTJmekhzUjBGMjg3aWRDdFdhcE5IVHQ?oc=5",
-   "fuente": "La Razón",
-   "fecha": "2026-12-18T18:00:18+00:00",
    "partido": "SALF"
   }
  ],
