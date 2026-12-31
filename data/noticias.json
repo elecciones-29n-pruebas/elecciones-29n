@@ -1,26 +1,54 @@
 {
- "actualizado": "2026-12-31T10:52:59+00:00",
+ "actualizado": "2026-12-31T18:44:46+00:00",
  "generales": [
   {
-   "titulo": "Última hora política, en directo | Feijóo envía una carta a todos los grupos parlamentarios menos a Bildu para iniciar una ronda de contactos a partir del 7 de enero",
+   "titulo": "Última hora política, en directo | Frente Amplio decidirá en su próxima Mesa de partidos si acude a la ronda de contactos de Feijóo",
    "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
    "fuente": "laSexta",
-   "fecha": "2026-12-31T11:42:55+01:00",
-   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/29/F006CE9D-1BAA-44CC-9A4D-16AE6F8E77CD/presidente-alberto-nunez-feijoo-rueda-prensa-ofrecida-este-martes-congreso-diputados_96.jpg?crop=5341,3004,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   "fecha": "2026-12-31T19:43:42+01:00",
+   "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/31/CA6BF684-26C6-4427-ABC6-DD052C79AB0F/representante-frente-amplio-ada-colau_96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
   },
   {
-   "titulo": "Jácome vuelve a recurrir al insulto y tacha al nuevo candidato del PP en Orense de «traidor, trepa y tramposo»",
-   "enlace": "https://www.eldebate.com/espana/galicia/20261231/jacome-vuelve-recurrir-insulto-tacha-nuevo-candidato-pp-orense-traidor-trepa-tramposo_496878.html",
-   "fuente": "El Debate",
-   "fecha": "2026-12-31T10:55:34+01:00",
-   "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/05/06/69fb1513c9647.r_d.2818-1572-0.jpeg"
+   "titulo": "Ayuso recibirá el 2027 en Ecuador",
+   "enlace": "https://www.abc.es/espana/madrid/ayuso-recibira-2027-ecuador-20261231190929-nt.html",
+   "fuente": "ABC",
+   "fecha": "2026-12-31T19:09:30+01:00",
+   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/1522131640-kw6B-U4011341023951PB-1200x840@diario_abc.jpg"
   },
   {
-   "titulo": "La presidentes socialistas de Navarra y Asturias advierten a Feijóo de que no darán \"ni un paso atrás\" en derechos y que la victoria electoral \"no es un cheque en blanco\"",
+   "titulo": "Frente Amplio abre la puerta a sumarse al plantón a Feijóo: lo decidirán los partidos que lo integran en una reunión",
+   "enlace": "https://www.elespanol.com/espana/politica/20261231/frente-amplio-abre-puerta-sumarse-planton-feijoo-decidiran-partidos-integran-reunion/1003744512942_0.html",
+   "fuente": "El Español",
+   "fecha": "2026-12-31T16:56:41+01:00",
+   "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435753.jpg?p=w:1706/h:960&h=SKD7lpxA"
+  },
+  {
+   "titulo": "Pérez Llorca y Azcón ofrecen \"diálogo\" y \"mayor lealtad institucional\" a Feijóo y Page advierte de que seguirá \"defendiendo la igualdad\"",
    "enlace": "https://www.elmundo.es/espana/2026/12/31/6b3617a7e85ece5c118b4593.html",
    "fuente": "El Mundo",
-   "fecha": "2026-12-31T10:48:48+01:00",
-   "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987085277881.jpg"
+   "fecha": "2026-12-31T14:16:46+01:00",
+   "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987095981137.jpg"
+  },
+  {
+   "titulo": "Compromís tampoco acudirá a la ronda de Feijóo y le acusa de querer ocultar que \"lo tiene todo arreglado\" con Vox",
+   "enlace": "https://www.europapress.es/nacional/noticia-compromis-tampoco-acudira-ronda-feijoo-le-acusa-querer-ocultar-tiene-todo-arreglado-vox-20261231140955.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-31T13:09:55+00:00",
+   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231140955_120.jpg"
+  },
+  {
+   "titulo": "¿De un 2026 oscuro, a un 2027 negro, negrísimo?",
+   "enlace": "https://www.nuevatribuna.es/sociedad/elecciones-psoe-nacionalistas-pp-vox-2026-oscuro-2027-negro-negrisimo/20261231130300257928.html",
+   "fuente": "Nueva Tribuna",
+   "fecha": "2026-12-31T13:03:00+01:00",
+   "imagen": "https://www.nuevatribuna.es/media/nuevatribuna/images/2026/12/31/2026123113005583460.jpg"
+  },
+  {
+   "titulo": "El PSOE acudirá a la ronda de Feijóo mientras BNG y ERC se desmarcan",
+   "enlace": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html",
+   "fuente": "elDiario.es",
+   "fecha": "2026-12-31T12:04:22+00:00",
+   "imagen": "https://static.eldiario.es/clip/04e8c6ad-0983-433c-87b9-09628e64177f_16-9-discover-aspect-ratio_default_0_x1023y429.jpg"
   },
   {
    "titulo": "Feijóo iniciará la ronda de contactos con los grupos parlamentarios de cara a la investidura el 7 de enero",
@@ -30,18 +58,11 @@
    "imagen": "https://www.ecestaticos.com/imagestatic/clipping/c1b/903/c1b90365378250d1de5ab9d1da828fe3/abascal-confirma-su-voto-a-favor-de-la-investidura-de-feijoo-y-apuesta-por-un-marco-comun-en-politica-exterior.jpg?mtime=1798541528"
   },
   {
-   "titulo": "El PSOE andaluz se prepara para la salida de María Jesús Montero tras su salto al Senado: «No aguanta otra campaña»",
-   "enlace": "https://www.abc.es/espana/andalucia/psoe-andaluz-prepara-escenario-maria-jesus-montero-20261230070717-nts.html",
-   "fuente": "ABC",
-   "fecha": "2026-12-31T09:58:29+01:00",
-   "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/30/monet-R1kL7K2HDmtlrxu0FAXjDwM-1200x840@diario_abc.jpg"
-  },
-  {
-   "titulo": "Torres augura una intervención \"clara y rotunda\" de Armengol en la investidura de un nuevo Gobierno \"que no ilusiona\"",
-   "enlace": "https://www.europapress.es/nacional/noticia-torres-augura-intervencion-clara-rotunda-armengol-investidura-nuevo-gobierno-no-ilusiona-20261231104837.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-31T09:48:37+00:00",
-   "imagen": "https://img.europapress.es/fotoweb/fotonoticia_20261231104837_120.jpg"
+   "titulo": "ERC, Junts, BNG y Compromís no acudirán a la cita con Feijóo antes de la investidura",
+   "enlace": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html",
+   "fuente": "La Vanguardia",
+   "fecha": "2026-12-31T09:30:04+01:00",
+   "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b349eac0c89c.jpeg"
   },
   {
    "titulo": "Desde la detención de Maduro hasta las elecciones del 29N: lo más destacado de 2026, en fotos",
@@ -49,176 +70,152 @@
    "fuente": "20minutos",
    "fecha": "2026-12-31T07:13:14+01:00",
    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/16/6b22acdf1675c9-20261441.png"
-  },
-  {
-   "titulo": "El discurso migratorio de Vox amenaza con enfrentar a la Iglesia con el nuevo Gobierno",
-   "enlace": "https://elpais.com/espana/2026-12-31/el-discurso-migratorio-de-vox-amenaza-con-enfrentar-a-la-iglesia-con-el-nuevo-gobierno.html",
-   "fuente": "El País",
-   "fecha": "2026-12-31T04:30:01+00:00",
-   "imagen": "https://imagenes.elpais.com/resizer/v2/UMWUREF6LFGJHASA3S2Z7MGO3M.jpg?auth=956930c4a88194da63e64d186a4282532c21d314e2e7eda0163ad7af2471c0fc"
-  },
-  {
-   "titulo": "Armengol arenga a la militancia del PSOE para ganar en las elecciones de mayo",
-   "enlace": "https://www.lavanguardia.com/politica/20261230/11719734/armengol-arenga-militancia-psoe-ganar-elecciones-mayo.html",
-   "fuente": "La Vanguardia",
-   "fecha": "2026-12-30T17:44:51+01:00",
-   "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b3534b7b623e.jpeg"
-  },
-  {
-   "titulo": "La Justicia confirma 65 días de suspensión para Samuel Vázquez, el policía portavoz de Vox que rozó un escaño el 29N",
-   "enlace": "https://www.eldiario.es/politica/justicia-confirma-65-dias-suspension-samuel-vazquez-policia-portavoz-vox-rozo-escano-29n_1_13765582.html",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-30T14:40:55+00:00",
-   "imagen": "https://static.eldiario.es/clip/c07436a9-8d94-43f9-ad24-08702818afce_16-9-discover-aspect-ratio_default_0_x702y336.jpg"
   }
  ],
  "partidos": {
   "PP": [
    {
-    "titulo": "Última hora política, en directo | Feijóo envía una carta a todos los grupos parlamentarios menos a Bildu para iniciar una ronda de contactos a partir del 7 de enero",
+    "titulo": "Última hora política, en directo | Frente Amplio decidirá en su próxima Mesa de partidos si acude a la ronda de contactos de Feijóo",
     "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
     "fuente": "laSexta",
-    "fecha": "2026-12-31T11:42:55+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/29/F006CE9D-1BAA-44CC-9A4D-16AE6F8E77CD/presidente-alberto-nunez-feijoo-rueda-prensa-ofrecida-este-martes-congreso-diputados_96.jpg?crop=5341,3004,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "fecha": "2026-12-31T19:43:42+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/31/CA6BF684-26C6-4427-ABC6-DD052C79AB0F/representante-frente-amplio-ada-colau_96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "Chivite pide \"firmeza\" frente a las \"posiciones reaccionarias\" del futuro Gobierno PP-Vox y presume de su pacto con Bildu",
-    "enlace": "https://www.elespanol.com/espana/politica/20261231/chivite-pide-firmeza-frente-posiciones-reaccionarias-futuro-gobierno-pp-vox-presume-pacto-bildu/1003744512445_0.html",
-    "fuente": "El Español",
-    "fecha": "2026-12-31T11:34:02+01:00",
-    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435411.png?p=w:1706/h:960&h=HKNJL1b5"
+    "titulo": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
+    "enlace": "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-31T19:09:51+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987393981430.jpg"
    },
    {
-    "titulo": "Feijóo iniciará la ronda de contactos con los grupos parlamentarios de cara a la investidura el 7 de enero",
-    "enlace": "https://www.elconfidencial.com/espana/2026-12-31/feijoo-ronda-contactos-investidura-pp-1hms_4496783/",
-    "fuente": "El Confidencial",
-    "fecha": "2026-12-31T10:46:00+01:00",
-    "imagen": "https://www.ecestaticos.com/imagestatic/clipping/c1b/903/c1b90365378250d1de5ab9d1da828fe3/abascal-confirma-su-voto-a-favor-de-la-investidura-de-feijoo-y-apuesta-por-un-marco-comun-en-politica-exterior.jpg?mtime=1798541528"
+    "titulo": "Frente Amplio decidirá en su próxima reunión si acude a la ronda de contactos que plantea Feijóo antes de su investidura",
+    "enlace": "https://www.20minutos.es/nacional/frente-amplio-decidira-su-proxima-reunion-si-acude-ronda-contactos-que-plantea-feijoo-antes-su-investidura_7079550_0.html",
+    "fuente": "20minutos",
+    "fecha": "2026-12-31T16:42:27+01:00",
+    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/31/6b367649424eb9-73742434.jpeg"
+   },
+   {
+    "titulo": "Rufián rechaza acudir a la ronda de contactos de Feijóo por su veto a Bildu",
+    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT1AyOU5ZSnhSOEZET2xibkNEc1ZaMWw1MXR3ZnRkZ2x2eXJaYzFhdGxSRzRQeERXN3dBMUFDVHViMEVNZVQxeS1yWFdpN0d2ZFZ4a01XMThZVldhTF8yZlhUakdrdXNPVFRMUjQwX2JNOXdLSnNfdEFYUGhrYkxXT3pYM1NzdS03dVpWUlYyaG84WGRjY3BXR0xCNjhVRkxIYy1ydEVjamw4TWw5WGFDUnB2VTVTbGJ4cVpnMHZfaHVMUlJybFJGa0dtajRlOV9j0gHQAUFVX3lxTFBURW9kTHg2cFFXTncxMWR1OVl1R2NES1FLWldvZVkwRHRPSHRPNExXdDFaQTJKTDA0aDVCa0M4eGwyZ25DZTVrNl9xNm9tWW9mekRUWDczV016b0NTMzR4TG9OdEFZY2JGR3VnTHQxQTZOeWE0cTQ3RWRQaXhCYjI3d2dlalhQdFc5bWVidFRBN3ItSFg3a2dwd2N0UEFpU09ja0NGSkU0TVhiWWx5WDVyV244SFMtcWMzWGxwbXB5YU1mMWpRN0E4SW10UXh2WU0?oc=5",
+    "fuente": "Ultima Hora",
+    "fecha": "2026-12-31T13:52:47+00:00"
+   },
+   {
+    "titulo": "El PNV cierra su peor año desesperado por la atención de Feijóo pero se lo dejan claro: \"Sois irrelevantes\"",
+    "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWZ4S1k1Qy1nNS1QUnhKNlJ2Rk9kdFRGaDhEdmFRZmNhcWpwWGVSaWpGczItN0xnRERSWTZhWjhRMC1yV3ZLb1JyYl9HREFHWGtibWRNVkdCSkNmR1Byc2RPamFOemtPb3hsUVptRHJOdVIyR0NTb1Q0cXNUbHYyazlR0gGHAUFVX3lxTE1OWHozV192b3BGeHpXeHlIYzgtc19XTERSTEJBNk9yeEdQYUlJRWg5Z3VTZDZBUm56TEhjR3N4MVFHZTIzbVdZRGh6MERjM2EtZHF1MmJEZmttOWUyVVplZlcxSXM3aWo0OWZ2WmNqLTd5dE56aGVIZTk4dGhSc3ljUWtvQ0xzYw?oc=5",
+    "fuente": "ESdiario",
+    "fecha": "2026-12-31T09:22:56+00:00"
    },
    {
     "titulo": "Resumen 2026: Alberto Núñez Feijóo conduce al PP de nuevo hacia La Moncloa tras triunfar en cuatro elecciones autonómicas",
     "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaW5TdnlLY3Z6MzhrMFBHbjdGSUp4U3RJeldTRlA0bHZfR1hNMmRsY2FBMjJvT1V3NUQ4NlJxV2V1NEtXR0k4NWlUWlFyeXNyTlVnVkJBMDYtMWtraVV0NGpkLVlfNXVKaXlsOEp5ODFUU2hEQ3RGMVJPRWNDdENHM213bnFtN0FNWnQtdGtuR1FiZzg3c1RrQ1loNGticTlDcFhDVXl6T1MtTzB4MnpHR19sSmNyQm9tVkF0M1l4T2VsRG9sMVozYnFCamd2R3hFRTVjVy1YQWUzU1k?oc=5",
     "fuente": "Teleceuta",
     "fecha": "2026-12-31T09:03:09+00:00"
-   },
-   {
-    "titulo": "Feijóo inicia el 7 de enero su ronda de contactos para la investidura, con Bildu excluido de las reuniones",
-    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVlZqMTlHMklYNjlVbXhONlNVbGl6TFJvT0IyX0hydWpiV0hqUl9SVjh5WnNJeTZBNXBEQjlFMFUxdjVKeXNZaVVwSnJKODNUQ1d5czhuT0g5VW4wMDZ1MXlwSDRSb2N2Y0c4OW5NN1VLaVNrcmZMTVFsNEJkbElkdVREN3pmVUI1ZXBzU2RVaGdrajBQbHFSNkVaY0N0YlJQcFB0cGdHbUdOX2FYVmh5eHYtcFpDQ2xsYmZTNUI3WkhSYl9KZFlrUnV2OTTSAdIBQVVfeXFMTjRMN1RnY3dab3IyZWVlWU9jakQ5NmJuRUU4TDdGVUE4bWpaeVJ0Z1ZLWE1QRTBQaUFnVDJpMjg5UExLS2ttYm54VFFsS1NZb1lEMmMtaFAtdC1tU0k1RWM0V3NubEtHZVhVbTNlSEJoM0NDTzlhZDNzczUwbnhVV1FKYmtWZm9NS21ncTZtVDBtcFFXTEhuYWFxcC1rcjdHMGlQM0dKYXNJMGdMdnZFUlZleE5BbmMxN3JFT0pLRHJuUFAySk1Rcjk3ZFByZXcwWFV3?oc=5",
-    "fuente": "Telemadrid",
-    "fecha": "2026-12-31T08:52:00+00:00"
-   },
-   {
-    "titulo": "Investidura de Feijóo, elecciones en mayo y relevo en el PSOE: las fechas que marcarán la política española en 2027",
-    "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQW44VXYtZHdjSFJvRXVyQ1RzVUdJczZJMVRxaXgzbFBVOUpWME84bXBnVEhtOXNRZ3FBcDJiV254SEZpNnNKazlKQ0ZjZ1p0NHJtYWFkN0dqVVhJRUFvMmV0cUpLU0FsOFFCdXctNjJZQmVsOVQ0WUJEYnU4clZDVGxqZTU0d085ek5kZlhxTTgwTExJM2c3SmlpWGxicm41cXVRVmhxX2I3VlVhemNnRURGUUNvYmk3M0R4ZkpybWtTblRM0gHKAUFVX3lxTE01Uk4tZkZxZHZwa21EWlFWSmMtdFhER2dpN3BVaVdyQk9FN1BEM202cnRjN29zT2YwYlAwc0thc2JGQ0RzdE5NX0JnUkU1SHBuSEt5QlBGVXZ1bzEzTjBPSjNMalRmVFVZZG51UmNaUXgwa2pIY3FlTW5KWFFQTDRlWW9GMHFGVkFzSU9GQ0tXU2toY0VRVkFzX0hrbEtrV05SZnVfVklVcEV2d05Dc3FSRTVfM3k1U1dBRXRLZ1BYbFFRMUw1enZld1E?oc=5",
-    "fuente": "Telemadrid",
-    "fecha": "2026-12-31T08:38:00+00:00"
    }
   ],
   "PSOE": [
    {
-    "titulo": "2026: el último capítulo del manual de resistencia de Pedro Sánchez",
-    "enlace": "https://www.larazon.es/espana/2026-ultimo-capitulo-manual-resistencia-pedro-sanchez_202612316b362712182d56027dbe1146.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-31T10:57:38+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/11/30/DC4E1AED-9633-4DDE-B87B-045A14F9659E/imagen-pedro-sanchez-comparecencia-anunciar-dimision-como-secretario-general-psoe_96.jpg?crop=1600,900,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "titulo": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y la \"falta de respeto\" del PP",
+    "enlace": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-31T19:06:37+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987399550892.jpg"
    },
    {
-    "titulo": "Vicente Vallés: «Pedro Sánchez decidió casi agotar el plazo para constituir las Cortes, alargando innecesariamente estos periodos en los que el viejo Gobierno no termina de irse y el nuevo no llega»",
-    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUjM5Vmh0MTVIQno2dDl4T0NaREpYNkpJbTJnU1VOb3haZHAzc2NrVlJ2SEd6OEJBUDFXb3JJU3FQU2gxc3VoU0w2LUJLbmotLU9hU043amxnWkRLbFFqd2c1UnIyMjduRUVlVGJBMmM4b0JtU2JiVHI4NGhwMnFZT1VDY2JHVDY2X29YOG9vaXlhNlFrQkp6TGM5V2tnRm5HcThIc1FzTTh3ajRWRzYtSlNiQUN3VFnSAbwBQVVfeXFMT1Q0OGEwYS1wNXhDUWFYSHlhQ29TcHZwcUFKSVh4STI1bnlKcU81VkQ0eTh0NnIwVnlUd1FYdElVQzdVOWV3Nk00TnI1WG9JMHd6Z21SUnlibVpDYzh5aTFvTTJWMjRIVEJVbnZSbkRoOTNwekhEanR2VGdGRzN3cVNmVWI0bk41bDU1MWZYZlNiNHBkcVdwU1Y1dFdtNG9CWnlnSDlDeW5zbEZNVXJoU3o5cEhUbTdNbTNmMGk?oc=5",
-    "fuente": "ABC",
-    "fecha": "2026-12-31T09:05:03+00:00"
+    "titulo": "El veto de Feijóo a Bildu para su ronda de contactos encuentra el 'no' de Compromís, BNG y ERC además del reproche del PSOE",
+    "enlace": "https://www.lasexta.com/noticias/nacional/veto-feijoo-bildu-ronda-contactos-encuentra-compromis-bng-erc-ademas-reproche-psoe_202612316b369704182d56027dbe7385.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-31T18:55:16+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/3715C1D5-E7AD-45C3-BC5E-970B65EE18B6/presidente-partido-popular-alberto-nunez-feijoo_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "Investidura de Feijóo, elecciones en mayo y relevo en el PSOE: las fechas que marcarán la política española en 2027",
-    "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQW44VXYtZHdjSFJvRXVyQ1RzVUdJczZJMVRxaXgzbFBVOUpWME84bXBnVEhtOXNRZ3FBcDJiV254SEZpNnNKazlKQ0ZjZ1p0NHJtYWFkN0dqVVhJRUFvMmV0cUpLU0FsOFFCdXctNjJZQmVsOVQ0WUJEYnU4clZDVGxqZTU0d085ek5kZlhxTTgwTExJM2c3SmlpWGxicm41cXVRVmhxX2I3VlVhemNnRURGUUNvYmk3M0R4ZkpybWtTblRM0gHKAUFVX3lxTE01Uk4tZkZxZHZwa21EWlFWSmMtdFhER2dpN3BVaVdyQk9FN1BEM202cnRjN29zT2YwYlAwc0thc2JGQ0RzdE5NX0JnUkU1SHBuSEt5QlBGVXZ1bzEzTjBPSjNMalRmVFVZZG51UmNaUXgwa2pIY3FlTW5KWFFQTDRlWW9GMHFGVkFzSU9GQ0tXU2toY0VRVkFzX0hrbEtrV05SZnVfVklVcEV2d05Dc3FSRTVfM3k1U1dBRXRLZ1BYbFFRMUw1enZld1E?oc=5",
-    "fuente": "Telemadrid",
-    "fecha": "2026-12-31T08:38:00+00:00"
+    "titulo": "La respuesta del PSOE al PP por el cierre por Navidad de las instalaciones deportivas de Vila-real: «Solo se interesan por los clubs cuando llegan elecciones»",
+    "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMnp4TUhNNzZhNExoMjNnMHBjdVNwYURsZ2R3MVhnLXRpU3JHQVNNc2FWMEpFdjdFek1KMWJGd3kzenQ4WWtqUmN1bnJybmM5QmdFbi15cGQxeW91X2V2Szh5Z1NJdEhlb3BPOU5SVmFhWUVjTHVWUElSUjRHYVVRNzlpdlNtblVLcU9VLXp1ZXcwWTlCbmR4RjFnTE11SzRfZXBsSnEzbGFVOVkyZVA4Q2FXNi0zQ1dpS0hXSWQtSVB0VGpKUVNIY200U3haeWtzQXdPYXZ3anNoZGhsLTRQbXd1NlNpODBhOXZvQ3JocHJTdU56Z2dB0gH8AUFVX3lxTFAwQ19RWHRKU3J2X3B2Q1RKSm1Ma3FrTUxuQU0zMDVJN2dMWUZfSFVES1l2ZF95WEd3R1hLS0NicS00YUp6OFoyakxLeHFmaXlzOTlMZVRia01IOHlGT21aREJ5eklWOExOZEVab2lrUWs0dkllLTJ5dlFxNHJnTDN1NEwwRUxsQUF5ZTRhWlJJc1E2VjQ5bEk1ZGhFZU9Ka3RxOG94a0RWdEx3RldEQnlDVzhkZFBUNEJ6M0dzX1hCcTdMVFJDdXg4X2JFekpHeE9yZ1F3aEdZMjg3NlgyTTBTWjhKMHJmbjJ0dFhJeEtrY2NkMFdjTG9wSjdndw?oc=5",
+    "fuente": "El Periódico Mediterráneo",
+    "fecha": "2026-12-31T15:06:30+00:00"
    },
    {
-    "titulo": "La agenda política de 2027: la investidura de Feijóo, las elecciones de mayo y el futuro del PSOE",
-    "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS0FOcDRETkhHLTduOUZJMHJFSmprV0Y1cWxUbFR4TzR1bmhMdG1MWVN3UDFrcmZtb01kSkpHQXpUbmgxbV9NVFBnZWZUNm51bUpEVDUzWEYxYTFsaHZLTllCSWhVNlJMRmdmdDMzQzdwMHV3OUZMM005T1RoYXRnZ3BaTmQ2UmlWOWxZaGE0TW9PVVduai1VVkJXOA?oc=5",
-    "fuente": "EDATV News",
-    "fecha": "2026-12-31T07:00:00+00:00"
+    "titulo": "Barómetro de laSexta | Pedro Sánchez, mejor y peor personaje de 2026: la muestra de un año de polarización",
+    "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaUJSWjhFZ0N4QUxJb180NVN6TFh4YnBwSXZuRG9Uc2FlWVdOT19DLUliYUJjSU1aWVFUdENvR2NmcUp2bDJGSEh3LWJURHVtdlBYVktrSzRkRGJQQ3FwdTlHUk0xdEFhY2NUSEN4SUJUN0hUdjlfTW1ZblRQZ2NEQzdPZmc3Y2N4dVNKNzdFUUx4eE8yM0owRGRjNFNSUzFYOXBWMWFXQ3JfR1I1S2J3TXVhSUxMZk51X3dCU3VqRjBNN3B0Nm83eXhiN0F0VXlkVlFnYi1rall1TWhKZENoT0U0akxTNTJFR0dRd3J2LVdRUk800gH0AUFVX3lxTE5RVFozQ19vcGNPWjBhNzBqdGw4bEYzVC1xM0thanhHV09NcXBFUWhDWGZRQnpDcUVvRWFYODJjQndRdFMwUFJlZGxndmtUanN2QnRRSWtiNkhlYnZoYkFTRi1XVmlveGt3Y21sNmJncUZ4ZnIyOVkzX2o1ZkRDV19QRFhuZG1iQ3dNU1p5VVRfVHEyUEdZTHcxWUVZSnluSU45U3E2aFhiVHJxTEVYQm5rTml0T0locHRfUzZ1UFJ2dkFLTWVSUTl5NVIyQVFLWmhHWFlaUGhtRTRfSkZXWmlsNXFKcmVnMVRiZXpac1A0QnpoRmE?oc=5",
+    "fuente": "LaSexta",
+    "fecha": "2026-12-31T14:39:41+00:00"
    },
    {
-    "titulo": "El PSOE aplaza hasta después de la investidura de Feijóo la decisión sobre el relevo de Sánchez",
-    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVlFZd0M4V0ZJMTRwdnhhZEpfMXBZcVo4ckJqUU1jb2ZUMDNBVl9hemM1V3oxY1Q2WUhhTTk3TUgtUU5NSVl5Si1HRWh0b3lPb1BGNWwya08yMm8zbTVnSGdtOWkwTnFmMnBQWGZ0X2c5ek1vR2I4Wld4S3BUWFhZMTYyMTdVNXE1U3k5WkVNZzNleENDVDJTSGh3dWNzd9IBowFBVV95cUxPalFHMVBJMUlfT21NREY4X19LZ3ZNcTdPek9mUEF3c0ZKZEhPQXBSbWUwOWVnWlVaQzVfbFB3SWViaUtMRFB6Unh4eU1LUzVqT3ROWlFES3BvWDVVR1pYa0IxX0hJVDk4bC1lVDFEVGE2VzNxcG4xMTY4QWI1X1daZHdnSldISHQyQmJlSmtxbnpzUXB5RnVNMk5fMkNRSUlVQzBN?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-31T06:45:03+00:00"
+    "titulo": "El PSOE confirma que acudirá a la ronda de contactos de Feijóo y le exige que desvele qué está negociando con Vox",
+    "enlace": "https://www.20minutos.es/nacional/psoe-confirma-que-acudira-ronda-contactos-feijoo-le-exige-que-desvele-que-esta-negociando-con-vox_7079483_0.html",
+    "fuente": "20minutos",
+    "fecha": "2026-12-31T13:23:34+01:00",
+    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/31/6b364904b7f680-57288692.jpeg"
    },
    {
-    "titulo": "\"La última felonía\" del Gobierno de Pedro Sánchez: el traspaso de poderes",
-    "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQXzVjRkpTdThZZW1EN1ZIQ010QWJCOEdXeXN1WXdJVlFva0ZOSU4xcnJuMG42NTR1SU5ZRFJVckxydTNURmloYnFWci1xYlhnZkF5MkxZdXVFdnM3eG8tSGk3LUVPNlBhSFZqZThtR0V6bE1LQjFPejliay0zVzVhSzBRM2JvMGxPbm9tOVN6clBiSmF3MXBGQkMxQ05sbXRqYllIbE52ZU5UazlGbFIyNFV0Zml5VktrQ3Y5UXp6eW1oWWpTV3pFaHh2OXo5S281WjNBOGM5RXRUcWI2c0RzNFFuS0NxeUNKN05wVnRSX2dKMk5NTVE?oc=5",
-    "fuente": "atresplayer",
-    "fecha": "2026-12-31T06:32:39+00:00"
+    "titulo": "Antonio Zapata Beltrán encabezará la lista del PSOE en las elecciones municipales de mayo de 2027 en Orihuela",
+    "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5iYl9mOUQwT2ZMOUpWck5Sencza2tuTnNPVUdUS3JtRWQtQUF3dU1XeWl4S1A4TUpJbzgw?oc=5",
+    "fuente": "Howl.Link",
+    "fecha": "2026-12-31T11:39:15+00:00"
    }
   ],
   "Vox": [
    {
-    "titulo": "Vox Córdoba reivindica un 2027 de oportunidades para los cordobeses y pide la recuperación del talento local",
-    "enlace": "https://www.eldebate.com/espana/la-voz-de-cordoba/actualidad/20261231/vox-cordoba-reivindica-2027-oportunidades-cordobeses-pide-recuperacion-talento-local_496929.html",
-    "fuente": "El Debate",
-    "fecha": "2026-12-31T11:40:36+01:00",
-    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/uploads/2026/12/31/6b36300d0a6d9.jpeg"
+    "titulo": "La \"insultante\" medida de PP y Vox en Castilla y León: obligan a víctimas de violencia machista a solicitar la firma de su agresor para las ayudas a sus hijos",
+    "enlace": "https://www.lasexta.com/noticias/nacional/insultante-medida-vox-castilla-leon-obligan-victimas-violencia-machista-solicitar-firma-agresor-ayudas-sus-hijos_202612316b369bef187d0d4959c59771.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-31T19:16:15+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/02/20/6D8EB403-772F-4FF5-A9FD-2CA287A6EB6C/son-casos-aislados-violencia-estructural-diez-victimas-terrorismo-machista-solo-mes-medio_96.jpg?crop=6000,3375,x0,y317&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
+    "enlace": "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-31T19:09:51+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987393981430.jpg"
+   },
+   {
+    "titulo": "El nuevo Gobierno de PP y Vox marcará el 2027, un año con elecciones municipales y autonómicas, en el que se prevén grandes cambios con la ultraderecha en el poder",
+    "enlace": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOMkY0OVdqRVVCQXQ1WENsZWJUZEV5RTliaG5TektrTFp0SHVJRm02bnU4WHRXSG9kNGVfdzEyN3BmUTFsNl9WX3pLcDV5OWpFNTJINFV1WS1BTERCV2QzQTZFOTU4ZF9RLTZ6Zi1YNFFOUG1zeER2VGR2VDJXRWZjYlRPcjhfS3Vkel9LbDJhdzRweThJRDl6NkxaYkR3cFpISUhyY2ZPaTV3MWtId3Q0LWpMU0xicHpsbXN4Ql9lVEstbDdiQ2I3NHFjZ2JKTXg4R1dUT3hlVEJscmxVSHBVOFpNMkxxUnhDSjBZUmZpTFFvNUhmWXJXMnZlTlF5dUlXR0hZWnFSWW5haWlFeUhRSU16RlBfZlNXUUpXZkJCdjRoelRIYTV3R2VYeFBUOFlQWTJNT3Z6NVphcG5o0gHQAkFVX3lxTFBlMERoTHlFQjBCVlBXbHk0UEo4Z0RIQS16SnVzZVpUdW15MS1FOVNMSU9sd083VjVNeGJrbERVV3A0T0t3S3ZoUWJVY1NXRVdHODNWanhmM0pJeDBnQUZEeUNaa01pTUZqWjNNSkRsMm5QTUFBZnBfVlJHaEhGeU40R2dYc3cwVFdnSmszQ08zU0szZW1YM1FUTVlvaHQtRXQ0YWJPakdlaG9YLUJmeTY4UGNmSTItbXBwaWdSclNHSmV2aVY5UFBGRVFBLVplWXpvempZaDJ5X2U3WENCWmE4S3oyYjdsaXhRbWU1MHAzcElBS1djU01hVDMtcmVpWno1SE9Hd3htM0swenN5UWpHd1dnQVJxa0tuc0N5ZlVMVTk5MXNJOGpNVHRKRi05SVdXbWhZNGh3V05iczc3TVUzOHhmWjhTb0dDWjE1RnVfQw?oc=5",
+    "fuente": "Cadena SER",
+    "fecha": "2026-12-31T14:18:15+00:00"
+   },
+   {
+    "titulo": "El PSOE confirma que acudirá a la ronda de contactos de Feijóo y le exige que desvele qué está negociando con Vox",
+    "enlace": "https://www.20minutos.es/nacional/psoe-confirma-que-acudira-ronda-contactos-feijoo-le-exige-que-desvele-que-esta-negociando-con-vox_7079483_0.html",
+    "fuente": "20minutos",
+    "fecha": "2026-12-31T13:23:34+01:00",
+    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/31/6b364904b7f680-57288692.jpeg"
    },
    {
     "titulo": "Vox amplía su estructura territorial con nuevos coordinadores en Ibiza y Mallorca",
     "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZlZRYnZVaThnYkNmRk5wMHlUc1VrVE5UWHZqY3hTVlVjUTBTZFFvUDV5M09MeWFnRE9LcEVXcXZNc2cwaUxxVVdnaV9maXZvTmFxTFlwVjJUaVFIb292eU5OSXhEM0tfM0lqajA1YW5FYzlOUmdfVGZKeENpQjlaUkVPM3I4RnRTaXNNX3FBMDYzU1YweFpKMnY5Nm5yeUJaYkFnTDZHOUtiUFF3LXBVVnZ6Wi0zRE1RelE?oc=5",
     "fuente": "La Voz de Ibiza",
-    "fecha": "2026-12-31T10:49:12+00:00"
+    "fecha": "2026-12-31T10:48:45+00:00"
    },
    {
     "titulo": "Paula Badanelli asegura que Vox se afirmó como \"la alternativa real\" este 2026",
     "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYVdwMjZHem0walJwUmRtYnlMSnZyWlMtaTBIZHRqek43U3ZMNWFTTWdWQ1ZFUFIwMm1Ob0huVW81cEZQdFk2QWhYRzcxcE1zOGVXRS1XcXBBNFdYTXJMM3ZVSnBET2RmcXJzVVFvMUVKTEw5OHpEd1pPRTBKMjlfM1pKU2h0ejBkX1ktQzhQdXl3d19BY3RHTXpxREFydnZyT052RUJ30gGrAUFVX3lxTFBIeVJ3TFhJeVFkMnhNc2hxeTRaZHlmRlkxZ1Z3dDNmdzBnaHJCQmFIZEx4cGVBQkp3UC12dGdaYTV0ZkJQUm5PZ3AtdkE3ajlZUGlnZ1RCY3lxREF6amFCZFNyYXRHSEl2Rmh2NEtMUy11WE5qNzdpRDZnbkhHT2RsbkJYSEdVcTdOejFCdWtqTEdUZS1laWRJcjV6NWF4M0VTU25XcTBrQ1JDRQ?oc=5",
     "fuente": "Córdoba Buenas Noticias",
     "fecha": "2026-12-31T08:06:57+00:00"
-   },
-   {
-    "titulo": "Las propuestas de PP y Vox en materia de sanidad: listas de espera, atención primaria y sanidad privada",
-    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORkdRR3Y2N0k4RWhYdS1iel95b0hEZ2l4Skl2RTRhS19hVDhTSVJ2aGRraGl0RkxTSGNEVUtyN041YXg0X0RlQTZIUzF6cE15bDFqTjBuTXZzcjRrQmt6YzQ1ZjY3U19icEc2dlVIYy02UkJGSUFrTGtnbjBzMmk3T2Vta1BpaTBBZmtTQUplVUVSMFZ0Nks0eHQzQXdCVkZIMTZ2ZHRaRmw5SV80MThYMk5ONGduTmZXYmVMSWY1UjM2c0hacV8yMnlka242TlRxTEZzNnExSGl2RE02Yk43R29ac9IB9wFBVV95cUxOTllFbUNqcklWbnZqbG1vMjZpWDRLbVpMc1dfQ3otX2dPVExUSG1DWGFaMkY4anhZQWlWelNwMFE0S1hzdFhGOXJ0OGxUNU1vS2p2eFlQNEFsR2dHZnp4OHlmUlQ1Y1NBVUtqMmRsX2NlSndEREVBQk5COGh6RWdENFhPS1ZsLVFCeU5ra0I5SWltX1daV05VeGpjMXhqRGFyZkJHeUFUNkw2RWYyNVhJdkt1WExRLTVyNFVNT0d1elJCaXUyZXRSU1d5UDE1cjVBckRvQVBvVmJLX0YwUUVsdXVzTGxtd09hYURvRUhvYkphNFFkZllj?oc=5",
-    "fuente": "Diario AS",
-    "fecha": "2026-12-31T07:43:03+00:00"
-   },
-   {
-    "titulo": "El discurso migratorio de Vox amenaza con enfrentar a la Iglesia con el nuevo Gobierno",
-    "enlace": "https://elpais.com/espana/2026-12-31/el-discurso-migratorio-de-vox-amenaza-con-enfrentar-a-la-iglesia-con-el-nuevo-gobierno.html",
-    "fuente": "El País",
-    "fecha": "2026-12-31T04:30:01+00:00",
-    "imagen": "https://imagenes.elpais.com/resizer/v2/UMWUREF6LFGJHASA3S2Z7MGO3M.jpg?auth=956930c4a88194da63e64d186a4282532c21d314e2e7eda0163ad7af2471c0fc"
-   },
-   {
-    "titulo": "Vox advierte al PP que no le apoyará 'gratis' en la Diputación de Valencia tras las elecciones de mayo",
-    "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNN1ltc0tsU2lvZEFONEZ3RTc3T3RHY183ZWtoMXhVYk9UN0ZmMk04YXNsVEFhaTV4ZThMTDBwZVVoekpMb3Z4OWdfVS1uOHVZX2Q2dlUxTU8xYUFfRmdEVWtEeFhxRzNUV0x1MkQxYi1HcGlpU3dWZGdiRHRFbjFoemlQTks1SWlsbjYxNU40SXZpTkx1aVpGSUFkalI1aVNFcWNkdU1KcHAxdURuWU5wb2tNUzVqNHVrLUpyN2lSN1RHT0RvZHJCLVJZdmtWa3ZuYmRqSFdBSmU1R3RRaGJ4NmNNUWF0bF84ZXFBTEdxY0bSAfYBQVVfeXFMTm1GNk5iZTVnSUo4ak5tX0pMS2taSkp5aGRXRS1GdEJWZXlkc1BJb2drUEdnR2ZOeDNfRU1tTDlVWEJzMVNMcTgzaWR6NEI2LWN6bDRHcjZ6anN2SGlvaTEwTmJuci01ekhQLU54akpZUHhJTWdZMU1VZDJ1WWEyUmpsTl9xa3huNDVMSGJBWmtBQkpQLXlyaEEwZ2k3cGpneVJ2a2x3SFNZcVphVzhuYVFXUUFnRFNyejdJcERBWEhxSHZzZ01qQV9QU1FINXU4ekJDTHJ0d0s3QkhYYmR2TkdLWWw0b2RQOExwVkgzRzEyZWgzajJB?oc=5",
-    "fuente": "Vozpopuli",
-    "fecha": "2026-12-31T03:45:00+00:00"
    }
   ],
   "Sumar": [
    {
-    "titulo": "El PP rechaza la enmienda de Más Madrid para el centro de salud de Alpedrete",
-    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc2pZcHRPbF91cm9XRXUxaVlFSEhJUmhFcnFsdnVnUldZcWN3OXVfUTIzYkY4b294Nk9KRzMzUE5MVDB5bnJXdXFDbTRUTXZoa2hxcUgzVlpPTUxiTlU0d0RDaGpRSTAwYUNucGk0RWVWM2loc0g0SEhVMVhTMXBGMVRkbjY0VkxobEs2X2VWYjJEMzQ2RmVUZHNWXzF1MlY3VGs0N1lPOVdqc1pvRGxMZkw4bGtpQWFyM1hsRXd1elQxeFA3bkdmaFNfaVhqNG5jekHSAeYBQVVfeXFMTUlzUnJLaHRNNTE1QmxjWHJVZEFVWmhDOVg3M1Vxb0xFM1ZHVGJ2N0tjNG13UVN2NjRla1daRC0xNS1MRlVGWU56a2NBRGZUVGNBX2x0UDA4ekQxM3dCR3JWSFFMTFpvM0tIdGw2aTVjOGt0MTNEcnI4SzVaZS1oOWFrbklJSHZaOWlMYUdPQmNXU2U0M000ZmlKbG5tVEJ0SUlJRlFGWVFxQ2VtbkJYNjcyMFQ0RjRfbmM5YmZtbko1ckhlVURJWVlVb0xSQ0lPM2lyb3JEakRjSTB5dWJoUk81dW9mb2c?oc=5",
-    "fuente": "Cadena SER",
-    "fecha": "2026-12-30T11:24:38+00:00"
+    "titulo": "La gestora del PSOE moviliza a las bases para las elecciones de mayo y fija el marco del socio de coalición de Sumar",
+    "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUUFEeXJoOGpvRTl2b09tdXRJT1lNUU1DM1p0WGlPSXY3MFhyR3liMEhiYklsdDRfeE83MFpRQlhuSnB2ZFBudXUtWWJHX3RLU0lvTGlCYUF2MkRGRDhoOGg0TEpmdW5nYW94Q1diaHJLVkFrOVJheWJMRVZQYUc0N3piUWw?oc=5",
+    "fuente": "MONCLOA.COM",
+    "fecha": "2026-12-31T11:32:32+00:00"
    }
   ],
   "Podemos": [
    {
-    "titulo": "Irene Montero sigue como eurodiputada un mes después de anunciar su retirada",
+    "titulo": "Media España, indignada: sale a la luz una noticia que pone contra las cuerdas a Irene Montero",
+    "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdy1TVWd1RUVfcU5Sc3JDRnNMaFAyWVBIWUowSC1xYVlmam1RYXdXQkxNOFE1VXUzMWQ5T0UydU9rVUZ3RmNMZzJPcXUtczdBZmFfSUZsY2V6Tm9rRGM4U0VRWFNhdHpuRTdvUmhnZDctbEpOWHVTczRWTDQxMGZscUNSZXdmRXVpZ0Q0?oc=5",
+    "fuente": "Catalunya Diari",
+    "fecha": "2026-12-31T09:06:00+00:00"
+   },
+   {
+    "titulo": "Irene Montero sigue como eurodiputada tras anunciar su retirada",
     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUUdMQ0VETVQ1c2RBV3BLLVBMVm5YTmtLUm1fRzhOSXRUazdRQVZGYUoxa3VMZXMxVUNFeUdLTnBleFR4dWtveFFRc1ktcl9aeFluV3I0VGZzT2Nmb3N1ZHlTQTV6VWhwY0lpUlowT1IxZUVIaUFjYjNWQXplN2lCTVY4V3lMX1lvNTNDc1hoUXdUeWlHUVdkZ04zMUtYOENTdXdjWlZuSDd2UQ?oc=5",
     "fuente": "Fuentes Informadas",
     "fecha": "2026-12-31T03:08:17+00:00"
-   },
-   {
-    "titulo": "La izquierda se fractura en Málaga ante las municipales de 2027: IU apuesta por Toni Morillas sin Podemos y Adelante Andalucía va por libre",
-    "enlace": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTlgtaXFLc3dUTTVRWWVhR2NUZjZVZmRYT0pvcGpKRUVuRl82NzJDemVsZUNzbC02R1FDY0k4bkRRNEpqTGZEd2pHMEdTVktZOVRrMWxSME9jTDRCbkJuWnZsU3o5bUxzTHZQaEd3Zzhsdkl5OTdLcFZ4T3E3Rlg4dGI0SHdVM1dxYXZNR3dvakZOZVpWbTZEYlY5eDRTVEdqenJoN3dqTFo2QWNjbWxlM1VXU2YtTGJqVm1mUS1GbFhfM2E3aDRPenJaalBsT1hjeDRIWThiUjBIcEg3X2o1ZHFKTDdEV1ZPOFNEMWEyTGljVEk0MGpYQVBOR3NJWW5URFNiSEFTODZzUWg1QjRlN0kxZy15bmFBTmNNWklB?oc=5",
-    "fuente": "El Constitucional",
-    "fecha": "2026-12-30T18:29:43+00:00"
-   },
-   {
-    "titulo": "2026, el año ‘horribilis’ de la izquierda: la extinción de Podemos, el hundimiento del PSOE y el fracaso de los zarrapastrosos",
-    "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWjVNejMzYVliM2pRNHRTcGlXYXBFVXNGVy1pdWJzQ2NqQXhfbkJid1dkVVBuSTJ4WU9KTmpkZmRGcTVUUzU5WEtaQm14clVCdGtGakVpWlBKbzQwdFFqcnh0QnZnV3NLSlZ4bjhoT2tkcFRuRWkxNnFEX2RPejJYR2pPM2NBN0c2RUdaVG9WVzhwd0xlMnFTeGNTaXFNWk5BdHNYTE5EU0tzS09WQlNHY255QkItNk5ldE9ERUoycDRpTlF5bXg2RDVaTG9PT3NHQy1iZTQxcUptdzhfb01OS2tGRjNtMkdDTDZFelRleEtmWGU4eGNLR0JDZ2E0czVsX3fSAYYCQVVfeXFMTXI2eUhlSXRYbGRHdDhTUHdzc1pRdnlwWEpHLVZkS2I3NFJoODFHdWZGTmFIMmoxeUx0Y25wdXVZZUpIaUxvLWNBb1NWRUxwT1p4RE1qMHlGVUhtQ3daWWpxUXNUZG5oOUNKOTU1MzF0MHpDQzR6d3dUaE1VWEdkZUNwOGFIVW8zYmdCdE1UUEd5Zk4tX2hqNEhsc05HZHNhWTlIRnhWTUYxUDYzT3g1aU1YNDQ5Q2t4MWtMOVFENmZoYjBTR1dYaWoyeVY2R0U3WnBlN2hsUkVBYmtldHEyWnFfUVZRZ3N4VVNjeVFRTW0tM3NxTkxWcG1DX2s0UlI4WnpDOU10dw?oc=5",
-    "fuente": "Periodista Digital",
-    "fecha": "2026-12-30T18:00:00+00:00"
    }
   ],
   "SALF": [
@@ -235,11 +232,16 @@
     "fecha": "2026-12-30T23:25:19+00:00"
    },
    {
+    "titulo": "El agitador ultra Alvise Pérez, cada vez más cercado por la Justicia: el PSOE pide imputar a tres empresarios por la financiación de SALF",
+    "enlace": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQb18tTlQzRS0zd2hENy1YckVybjBqR3M3dTNKcWswd0FXYjd5NmEwRzhRSnpPRmZzbW15UnhOUDFKVUxHeTUtOVc0NUxJUlplTDZKN1JGMlpRclB0aGYtSTZTNDZUWE5pWVhCN0RsYTJGb05BUkJPOEdkazk2WnJsQUpIWng3Rk5lSHNMdXFGOGFGVWdEMUhxTzMteVJGNDNPU3pIYlQ4djVqc2lLeTQ4aXIxSzVLVzRkUm5WdXNVRUdsNjhCdTM1eVhhbUdYOTMzZEhydC1PNFkxa09adVo3SXZlZ2RxRWdJWWhWanpBdWxlYlUwNWVsYnBtX1Y0S2RYbUhUZFMySHVTYjVVdTB4SFk1QndfcDQ?oc=5",
+    "fuente": "El Constitucional",
+    "fecha": "2026-12-29T16:57:27+00:00"
+   },
+   {
     "titulo": "El PSOE pide al Supremo que impute a otros tres empresarios por financiar ilegalmente al partido de Alvise",
-    "enlace": "https://elpais.com/espana/2026-12-29/el-psoe-pide-al-supremo-que-impute-a-otros-tres-empresarios-por-financiar-ilegalmente-al-partido-de-alvise.html",
-    "fuente": "El País",
-    "fecha": "2026-12-29T14:28:41+00:00",
-    "imagen": "https://imagenes.elpais.com/resizer/v2/2PWXB3Q7VBHMNGTAFGJR2L7AEI.jpg?auth=dc06ece2400ba29ae86e4b54a3260ce7aaf33d572e59e7b840ab74fdc5bb4898"
+    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVHMwclB3UEt5TVByUmU0R2ExTGllRVRDeVd1WFBQc2ZuSzBWVG05Q1N5Sm9MSXhyaVJPNllTTTBRVTBuWVQtRWpaS1RWcFdwcmVJSUkxenRxcU1HMnlTQXBTMWk5VmkwcE9rU0xiaEk4UDc4VGdEQ2xMbGI4RnMzSkY3THRKbmtIOWpuNGZ1dnRNVzJHZ2VzbmcySGhlSDM0NDhHdGVqcFFPQWpsaG5pMnIyLXJKaDQ4TTFpV3hNM0c4Y0g5MDJBZWlqczN5aGxLclFXWndfTFl0T1NRUDRtMm9n0gH2AUFVX3lxTE5VbUdOM1pVcDZyeGZkOVBldVdQOU53MnNNNWZCVldhaUNNTXpkM3hxRDdCWUdkazBDb29wdVZ4QjZCSlktcWFVZHpuX1hqS0hTZVdqenZ1NFdKUmdoYjNJV0FXWTRhZ1BpRHBFU1F2MklGUDNtRzhGSzBMR2RIYVJvYmdhbkY1UHNVZVU0Rl9QSHpWalJERE56Q1Q5cC05UGdwdDV6eVNTRkFzLWJ2LTBWN3d6NE1yRWJEaTVLOFh4OFJlUnBuRFBkSUxmVjBDeHFKSlpkYi1faTVpRng5VDZVR0tzM19Kb2ZOcHVzWVRqX1AzWk5mUQ?oc=5",
+    "fuente": "EL PAÍS",
+    "fecha": "2026-12-29T14:28:41+00:00"
    },
    {
     "titulo": "El PSOE pide al Supremo que impute a los financiadores de Alvise y que testifiquen sus antiguos eurodiputados",
@@ -251,14 +253,59 @@
   ],
   "ERC": [
    {
-    "titulo": "Colau pide a Rufián una reunión para tener la \"máxima coordinación\" en el Congreso",
-    "enlace": "https://www.elmundo.es/espana/2026/12/29/6b33eacfe4d4d89a538b4577.html",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-29T18:23:21+01:00",
-    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985644343453.jpg"
+    "titulo": "El veto de Feijóo a Bildu para su ronda de contactos encuentra el 'no' de Compromís, BNG y ERC además del reproche del PSOE",
+    "enlace": "https://www.lasexta.com/noticias/nacional/veto-feijoo-bildu-ronda-contactos-encuentra-compromis-bng-erc-ademas-reproche-psoe_202612316b369704182d56027dbe7385.html",
+    "fuente": "laSexta",
+    "fecha": "2026-12-31T18:55:16+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/3715C1D5-E7AD-45C3-BC5E-970B65EE18B6/presidente-partido-popular-alberto-nunez-feijoo_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "Rufián se abraza a Otegi: ERC plantará a Feijóo en su ronda de consultas por el veto a Bildu",
+    "enlace": "https://okdiario.com/espana/rufian-abraza-otegi-erc-plantara-feijoo-ronda-consultas-veto-bildu-21498204",
+    "fuente": "OKdiario",
+    "fecha": "2026-12-31T14:17:27+01:00",
+    "imagen": "https://okdiario.com/img/2026/12/31/1003742731060_15703205_1024x576.jpg"
+   },
+   {
+    "titulo": "Rufián rechaza acudir a la ronda de contactos de Feijóo por su veto a Bildu",
+    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT1AyOU5ZSnhSOEZET2xibkNEc1ZaMWw1MXR3ZnRkZ2x2eXJaYzFhdGxSRzRQeERXN3dBMUFDVHViMEVNZVQxeS1yWFdpN0d2ZFZ4a01XMThZVldhTF8yZlhUakdrdXNPVFRMUjQwX2JNOXdLSnNfdEFYUGhrYkxXT3pYM1NzdS03dVpWUlYyaG84WGRjY3BXR0xCNjhVRkxIYy1ydEVjamw4TWw5WGFDUnB2VTVTbGJ4cVpnMHZfaHVMUlJybFJGa0dtajRlOV9j0gHQAUFVX3lxTFBURW9kTHg2cFFXTncxMWR1OVl1R2NES1FLWldvZVkwRHRPSHRPNExXdDFaQTJKTDA0aDVCa0M4eGwyZ25DZTVrNl9xNm9tWW9mekRUWDczV016b0NTMzR4TG9OdEFZY2JGR3VnTHQxQTZOeWE0cTQ3RWRQaXhCYjI3d2dlalhQdFc5bWVidFRBN3ItSFg3a2dwd2N0UEFpU09ja0NGSkU0TVhiWWx5WDVyV244SFMtcWMzWGxwbXB5YU1mMWpRN0E4SW10UXh2WU0?oc=5",
+    "fuente": "Ultima Hora",
+    "fecha": "2026-12-31T13:52:47+00:00"
+   },
+   {
+    "titulo": "ERC, BNG y Compromís no irán a la ronda de Feijóo y Rufián critica que se excluya a Bildu: \"Mal empiezan\"",
+    "enlace": "https://www.20minutos.es/nacional/rufian-critica-que-bildu-no-forme-parte-ronda-contactos-feijoo-afirma-que-erc-tampoco-ira-mal-empiezan_7079476_0.html",
+    "fuente": "20minutos",
+    "fecha": "2026-12-31T13:12:53+01:00",
+    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/30/6b0cb00a39b2c9-12974932.jpeg"
    }
   ],
   "Junts": [
+   {
+    "titulo": "Junts tampoco se reunirá con Feijóo pero le trasladará su posición en defensa de Catalunya",
+    "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVjdTcWFGRS01Mm5WdU83X1NlNG43UDRBS2FBUG92QnNoYzdvX2pobl9yUFI2S2ZWaW94NUw1akZvSFFRRUJ6eU42RTBiTUlwb2NZcWRYbmJuM3BURElRQlp4TExBZ0wzaWFaWGFkYzRLSHYtWmwxNmRsRUphQnhOdlJ6SGdRTFcyZVZrd09kMlBHU1dQdVRCY9IBmAFBVV95cUxQLVQ4c2VMdy1MSTVQWmJBYnJxSUlnRmhtMlR1LXl3cm9lckhJcURPYnpjWl94aWR0OHRzc0RSakNMT1lBaVNab1FjZXlaM0lMM1hXX1AwZU1uSmpOSGg5bmtub2sxQXlsZllwSk14blE5T252UDYzME81ckRDWmhDSzlkMWg5MnJia3NKNURhRmtiaUtkbnZtWg?oc=5",
+    "fuente": "El Periódico",
+    "fecha": "2026-12-31T18:38:38+00:00"
+   },
+   {
+    "titulo": "Feijóo abre ronda con los grupos menos Bildu a la que ERC, Junts, Compromís y BNG no irán",
+    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaG96cGJ3UzN0amVkb3RzNmJNYkZQZ0pTVHZFbVpKOTBsekRjRUtFazg3U0tSbnhNakxyWUxUbWF4VUhDcDJTdW9XcHFQQ085UUhpTzcyLXhaVkpmNktJLThNbGI1dFZlSEx2T1pBNV9OczdEQ3hEWmIyZ0E5Nnl2UUVFMFhzTFhPVFFUbWtDSlpoeWNFSjFmR05ySUJPVzhCLWtmSmVWbnNuaXBkZmEtckdJWkwxYklKX0pHeERsYnRQaXJIeXAxYl91ZzNRMjhwNmM0VVJn0gHwAUFVX3lxTE9Oc2pTbnR6NDBIUEVTNWFzcVQ3VFh6SVVvZ3E4WENVdWNiX3pfMWFWSzRwM2g2eFRYNnBXVHRLdFBQNEFnQ3JxeWh1OVNWVGRZUlJFMGpVOWVnVGNIR3NZRGZCV3BuWmZYV3JBV0tsUEw4MTlhRHJpTUpwZzc1dlgzOUxJOEtZeEtEa0JidEdqcEREYVR5MjZpd2ZyLWpFcDZIS2Vld19Ka0RibGpOMEdRaU9DN2RCN000VWZjSGRGZFNTMW5DRGhTVmhDekZWXzQ4Qml5c21DaFlqb1JIZ3R3dFp0T2k5eUJvTzZXcG1QeA?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-31T18:03:00+00:00"
+   },
+   {
+    "titulo": "Junts pone fin a un año en el que recupera a Puigdemont, pero pierde su poder decisivo en Madrid",
+    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObHJrTGtRdV9vaUNUUS1NSmU3aDEwQnZoa016ZHZZSUg4cDhJeGZkMnJZYWxSZXRINFhkclA0ZWFpQ1FhNkhNNGZnWTJYeGduRE9ZRjAySEtUbkR2TEs5MGFzVVlLVmRIaGhiRGlYVWdLYmNpV05RbWZYLVZ0MUhxYVhMdjdjdHJyZVZUVW1uWFFZa0Z2MkNobWlDWmZ2d3lMMGlpbzR6SlR4UnBIWHNnUGxfVlhFYUZJSkE?oc=5",
+    "fuente": "Servimedia",
+    "fecha": "2026-12-31T10:57:00+00:00"
+   },
+   {
+    "titulo": "ERC, Junts, BNG y Compromís no acudirán a la cita con Feijóo antes de la investidura",
+    "enlace": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html",
+    "fuente": "La Vanguardia",
+    "fecha": "2026-12-31T09:30:04+01:00",
+    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b349eac0c89c.jpeg"
+   },
    {
     "titulo": "El independentismo cierra 2026 en horas bajas, con un regreso descafeinado de Puigdemont y con Orriols al acecho",
     "enlace": "https://www.eldebate.com/espana/cataluna/20261231/independentismo-cierra-2026-horas-bajas-regreso-descafeinado-puigdemont-orriols-acecho_496763.html",
@@ -271,76 +318,75 @@
     "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVFREaDBCQjVVUlhWcFMyMmo4alFFeTM2ZFZXb0xVSzFDcnRyNk5mendBVWhmQi00NWZDOHliUzBEcXBvWnpBbTVxOFg4M1JvSU1yUjN3XzBHWGktdjBXVDBjYy1KaFdialRUSDlicUUtS05WaFBLNzcxVGEtZWZwc3ZIVFZMY3phT0dlU0RYc2p1ZTjSAZgBQVVfeXFMT0dfLWIxX294U0JKVGVSRlliMXJaQnhCR2pJbjFyUHdPWDJnbFpudW9OV2JTbTFYYkhLQ2pnR2dobDVJLXpPMTdaaV94SG1udEhJNWpudXNSendmMnpoZTEyYUdyaGJ1UThEdlNzM1Q3bFFxckhyVVFkT09wT0tkVXByU0hvdnZBWi14YkpLMXpBU0ljRXFMQ3c?oc=5",
     "fuente": "Hoy",
     "fecha": "2026-12-31T00:00:00+00:00"
-   },
-   {
-    "titulo": "Carles Puigdemont: trayectoria, regreso y estrategia política",
-    "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLXRTU1hvSGZHcjhuTDFORms5eW8yWjhKSzhUd1pDbGNXQ1AzWTUzbEJ5UXU3ZnVkc3lNczExOHRYZE9rcWQtdnhzS2UwM013MDItUW5vc2E2dGY3LUZZdnJ4OEZBR3hmcGFvaXdxeW1ZZHVIWDBqek1SSXdtZ25xdU8tZFBQR3FzWG12OVU0VFptd2x3Sl9aQl9sTQ?oc=5",
-    "fuente": "El Boletín",
-    "fecha": "2026-12-30T21:58:03+00:00"
-   },
-   {
-    "titulo": "El Supremo no ve indicios de delito de Sánchez en las revelaciones de Puigdemont sobre la amnistía",
-    "enlace": "https://www.20minutos.es/nacional/supremo-no-ve-indicios-delito-sanchez-las-relevaciones-puigdemont-sobre-amnistia_7079187_0.html",
-    "fuente": "20minutos",
-    "fecha": "2026-12-30T16:11:29+01:00",
-    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/30/6b351e74a9c247-18119947.r_d.1155-464.jpeg"
-   },
-   {
-    "titulo": "El Supremo archiva la denuncia contra Sánchez por las negociaciones de la amnistía con Puigdemont",
-    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORV9fMWZqZjVGanhZTjYxSmhaS3JOaDllam1FbTB2eUw4MVQ4eWtsX1VKamRGRFhFU2NNS0I2Z3BLSk9EblU1Sm0zWWRXbUVBbWhfZnphcGVVUXpieVcxUTd6MU5KQW5CTWRHWFE1Vk0zRFFoNEZ0Wl9NVkFyNEcyV2ZtU25pMW1IdG9ueElaZW9uRUNCcGwtRWlwQXUyLXVhZm9yUHE0QVDSAa4BQVVfeXFMT2FLcE1Qd1pvb3A0MWlaVU9aOXhoWXVDT3R0eWgxekgtUHNMa3Q4RlltV0ZZLTNtLThHN0k5XzQyS1BvWUJrQ3VxZUlkNmdSSTJrS3lNZHhIQ3l3N2I4VThiRDhnekR2bkd3V3JaM0c2U0h5aEVjSzhWaWs3ZTIwUDhpQU9aeWVpeXE5dWxfazhQY0ZBVUZHMTRnWXVnSzZCQ1BKUElKdjdJS3FkU1Vn?oc=5",
-    "fuente": "Telemadrid",
-    "fecha": "2026-12-30T14:52:00+00:00"
-   },
-   {
-    "titulo": "El Supremo no ve delito de Sánchez en las revelaciones de Puigdemont sobre la amnistía",
-    "enlace": "https://theobjective.com/espana/tribunales/2026-12-30/supremo-delito-sanchez-revelaciones-puigedmont/",
-    "fuente": "Noticias de Navarra",
-    "fecha": "2026-12-30T14:35:02+00:00",
-    "imagen": "https://theobjective.com/wp-content/uploads/2026/12/sanchez-ciudad-francesa.jpg"
    }
   ],
   "Bildu": [
    {
-    "titulo": "Última hora política, en directo | Feijóo envía una carta a todos los grupos parlamentarios menos a Bildu para iniciar una ronda de contactos a partir del 7 de enero",
-    "enlace": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
+    "titulo": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
+    "enlace": "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-31T19:09:51+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987393981430.jpg"
+   },
+   {
+    "titulo": "El veto de Feijóo a Bildu para su ronda de contactos encuentra el 'no' de Compromís, BNG y ERC además del reproche del PSOE",
+    "enlace": "https://www.lasexta.com/noticias/nacional/veto-feijoo-bildu-ronda-contactos-encuentra-compromis-bng-erc-ademas-reproche-psoe_202612316b369704182d56027dbe7385.html",
     "fuente": "laSexta",
-    "fecha": "2026-12-31T11:42:55+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/29/F006CE9D-1BAA-44CC-9A4D-16AE6F8E77CD/presidente-alberto-nunez-feijoo-rueda-prensa-ofrecida-este-martes-congreso-diputados_96.jpg?crop=5341,3004,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "fecha": "2026-12-31T18:55:16+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/3715C1D5-E7AD-45C3-BC5E-970B65EE18B6/presidente-partido-popular-alberto-nunez-feijoo_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "Chivite pide \"firmeza\" frente a las \"posiciones reaccionarias\" del futuro Gobierno PP-Vox y presume de su pacto con Bildu",
-    "enlace": "https://www.elespanol.com/espana/politica/20261231/chivite-pide-firmeza-frente-posiciones-reaccionarias-futuro-gobierno-pp-vox-presume-pacto-bildu/1003744512445_0.html",
-    "fuente": "El Español",
-    "fecha": "2026-12-31T11:34:02+01:00",
-    "imagen": "https://s3.elespanol.com/k/imgp/cms/elespanol/11435411.png?p=w:1706/h:960&h=HKNJL1b5"
+    "titulo": "El PP desdeña la agenda de Pradales y EH Bildu mira a las elecciones",
+    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS3JrRHZOb2xCVnRGaTVuSnNCRGw4QlhrT1g1LXVuRFNqWnFnRl9kMEFWcDVxeHVkdnNVRTZvVTI2SjRHZWxCTDZkc2pRc0pYV3k3bkFGc2NHeXFMUHBDVTlfUXVGYjBCdUtaRGNLa2duZzlNUjNYMndBMndxdnJINnl1SXlJc3JIc0o0Z21mbFNnNlBSZ1hJMUpqaHEzTHpiUmlpblBKU1o3ZnlVZUtjMnlsblhGRFFT0gG-AUFVX3lxTE9RZnZlWkNuMHZrMEZ5aHUzWmltQ0RmR1RWM3JfVC16ODY0a0JoRWlPOEYyZDBRZms1LXRKTjQ5aXBqbzJ1YUhpYTkydVdnNHNQRWJlNnlVNHVIMVRkMms0dmUtMVgzZ3hrZGIwR2dOQWVoakJSRXJyelBPNU9XZUl3ZHZMVnBnX0Z2ejMtcHZ6STFudFhKZEVMbnZQSVRzbTZpcC1iY2hkMTFVbEI1OG5IY21iYnlYc3RUNHdpSVE?oc=5",
+    "fuente": "Noticias de Gipuzkoa",
+    "fecha": "2026-12-31T15:06:23+00:00"
    },
    {
-    "titulo": "EH Bildu se compromete a construir \"refugios democráticos\" en 2027 frente al \"bloque reaccionario de las derechas\"",
-    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOQ2taRWNXUF9rS1k4SHhhVzEzNTczbEJ4ajNwR2lyMmtWMDVGSnhGSUpzSGdvZkRrS3ZKclViMld0akh5MlJkWGp5MkhHTURkbjZuNkM1WU1yT2ZiOUNlcEh5NFQ4NTJvVkluY1FWa0pwbXNXNDYxdDhqbGp2WFhMa3FPcEFoaWs1dFloSi1PcllNelRPazN6NTN0dUZjTko4VWhCQlNjU1c3eXJ5UVl5OFlReWc4SVpnbXg1V0ZHRkVFa2xPZl96cWQ0MUI0eXBkR1JVc1pCR3pmQjFYTXVsNm9JbjA4R3RqUTRIaDlR?oc=5",
-    "fuente": "PressDigital",
-    "fecha": "2026-12-31T10:45:00+00:00"
+    "titulo": "ERC, BNG y Compromís no irán a la ronda de Feijóo y Rufián critica que se excluya a Bildu: \"Mal empiezan\"",
+    "enlace": "https://www.20minutos.es/nacional/rufian-critica-que-bildu-no-forme-parte-ronda-contactos-feijoo-afirma-que-erc-tampoco-ira-mal-empiezan_7079476_0.html",
+    "fuente": "20minutos",
+    "fecha": "2026-12-31T13:12:53+01:00",
+    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/30/6b0cb00a39b2c9-12974932.jpeg"
+   },
+   {
+    "titulo": "EH Bildu se compromete a construir \"refugios democráticos\" pueblo a pueblo en 2027",
+    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc0ZQaDZ6ZHJodjNEUVZQU19mU0VPbWtvRVFwdlFDUGpOQkVkZmZISThVRlRrLWNWcEhsUDhLV2JsbFJGUXdrYkdld3Q5U1hlaHRvOHZHYkdIT3ZoZmdtQ2dnLTc4T3BUYlppNm90TFRSbDN4aXV5U0M4NUtDSTlINzRRWXlSdGxCMXFYQzZUVmNCTzVHVG9ka0U3YUFnZmxuUUhZT1VHMFFvd9IBrwFBVV95cUxPaEI0OGs0VndjQ0cwTE5TSk5sbDBlM2JqOVNaVnFsZFZhdkhOVW45X3BLMU56NENRZmhJS0xnbmFSb0FxSHFwdFA4ejZGLTVOcVFJRFV3N0tROVhsV21hYXNRT0xQbEh0NmIyTUNvc25sZ3VvekpVLXFPbGExNUw4TmpDVmIyS2ZtNkRycUtoTFp0blN5UWpaNHFQcUdCQ1pQclpSTEx3UEtpQm1OUzg4?oc=5",
+    "fuente": "Noticias de Navarra",
+    "fecha": "2026-12-31T11:03:06+00:00"
    },
    {
     "titulo": "EH Bildu plantea crear refugios democráticos en Navarra en 2027 frente a las derechas",
     "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbmtZZXQ5US04bEZya3U2aUFaS2dyaGxfaHh0RFhWTGo5MVRwR05nZHF2VTRMc0d4a25LV1B5RURwQVBuSG9raGJqN3MzSXNRMnJIVHpsX0R0Qm1USEpnMXZ6aVBSN09mRmQtQ2dtR3NyOXVadzFuWVZvNkIwbzNRUHhiaWRsY05lRDdhOEV1WHBkejcteGpGTnJWZjBqX1otenZRR1JRRk0tWUp0VWtpcWpwaUh4WmMwZEs4N9IBwgFBVV95cUxNMS1vaGRaOWlOSTR4UmIwSk8zcTNPdzUxRkZqdEItV3E2cVU5NnlIYzRPWWNpbWlvOTJ4bGNmaEdURkZkaF84cTlhMThUYmxkS1JVS3ZJc01PWjN0dkxOVm02UEd1S2h5RVczdEtCOC1vOGFfZ3I3Mnc4REx5aC1YOWlWOVNBTXlaR1V4YUkzNy10YXVvcThzLVJuOTRsX0Y5RG90em1VS2psMWVVeC1iN0djUVVzRjBhWDQwS240RnVrZw?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-31T10:42:38+00:00"
-   },
-   {
-    "titulo": "EH Bildu se compromete a construir “refugios democráticos” en Navarra durante 2027",
-    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaWVvcmpKZVpQZHRldzVfbnBhX3dWN2tIaGREaWdCRnRHQ2FoRDNoZmNhTGxITnNpTXM1cWh5RzZUZFR3TG9oeDh0ZDR3UmtkTzFuY2Y1bTZxaDYxamc1Z00tU3g2a1RLdHlYbWVCS3loZ0t2SnFzWlhDc3IwWDQ4ckRwcmR0TkRuSWNCbExxY3lsWTFRQ0xWR0tqaVpqQlZlWXNrcW1HSTQ4dGNRdWx1MW5wXy1oWXBJUEprTWlnODN5cVA2NlhHLWxYeHYxcGFTdmVneVZuUHBrbFFEVnM0QWJDaw?oc=5",
-    "fuente": "Pamplona Actual",
-    "fecha": "2026-12-31T09:56:22+00:00"
-   },
-   {
-    "titulo": "Feijóo anuncia una ronda de contactos con todos los grupos políticos salvo Bildu",
-    "enlace": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html",
-    "fuente": "La Vanguardia",
-    "fecha": "2026-12-31T09:30:04+01:00",
-    "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/30/6b349eac0c89c.jpeg"
    }
   ],
   "PNV": [
+   {
+    "titulo": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y la \"falta de respeto\" del PP",
+    "enlace": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-31T19:06:37+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987399550892.jpg"
+   },
+   {
+    "titulo": "PSOE, PNV y UPN aceptan reunirse con Feijóo; ERC, BNG y Compromís rechazan la cita",
+    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMEI2SlZWUzdPcTNxVEtMTGpKZHJGZGhFSFFua21CVTdYOXNUMDZJdHBlWGpqMi03RVMxMW9lNkt5QjBESjg0MWU3aE16WnZoeEVhd0kwNV9JRUs3N1lPVzhrLWNoUDZvd2hkRENiYmZuLURUNHpTZl85TVdBLU5aZndLMGk2V2lBMUVZTmU4RWFZNzhQTzkxUTNMVHd2UHFYSzdKNzBza1JvRnhfRDM2SHVpdkrSAboBQVVfeXFMTVZaczg1SXZlOHJzQVNIeENLUXJPY2ZGcVJwX0lNcDdIVGh0Vy1YZVhqODkwZ3J4NnotR29vUHpIdG90T1Mzc1RHazJDYjU5Q2g4UlU1ZXZiRW9nTl9BdUhTU3pONjZ2SFNMMlh5bVdGTzBtd1lpU1BBLWRGcUlVcF94aGJab1loNnZlb2pLMTZDdkxVRDFCWmUzQXk2WDdjVnI0dDFyVU1FNmJuSFoxeE5ZZk5EdTFZMFpn?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-31T17:04:34+00:00"
+   },
+   {
+    "titulo": "El PP desdeña la agenda de Pradales y EH Bildu mira a las elecciones",
+    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS3JrRHZOb2xCVnRGaTVuSnNCRGw4QlhrT1g1LXVuRFNqWnFnRl9kMEFWcDVxeHVkdnNVRTZvVTI2SjRHZWxCTDZkc2pRc0pYV3k3bkFGc2NHeXFMUHBDVTlfUXVGYjBCdUtaRGNLa2duZzlNUjNYMndBMndxdnJINnl1SXlJc3JIc0o0Z21mbFNnNlBSZ1hJMUpqaHEzTHpiUmlpblBKU1o3ZnlVZUtjMnlsblhGRFFT0gG-AUFVX3lxTE9RZnZlWkNuMHZrMEZ5aHUzWmltQ0RmR1RWM3JfVC16ODY0a0JoRWlPOEYyZDBRZms1LXRKTjQ5aXBqbzJ1YUhpYTkydVdnNHNQRWJlNnlVNHVIMVRkMms0dmUtMVgzZ3hrZGIwR2dOQWVoakJSRXJyelBPNU9XZUl3ZHZMVnBnX0Z2ejMtcHZ6STFudFhKZEVMbnZQSVRzbTZpcC1iY2hkMTFVbEI1OG5IY21iYnlYc3RUNHdpSVE?oc=5",
+    "fuente": "Noticias de Gipuzkoa",
+    "fecha": "2026-12-31T15:06:23+00:00"
+   },
+   {
+    "titulo": "El PNV destaca las certezas y el modelo de país expuestos por Pradales en su mensaje de fin de año",
+    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMkhvaldfYXliTno3elVmTXpyLUtSdVlTWkV4bDdfd3NNY0d1UlFiekg4aVU5eXRvTm14My1wMDk2djNUV2ZJRWZaQzlqVXQ3TkVhaWU1VkxiazN2UzA1NG45UllZa01qUExKczhTREZhZ19SN194bGNGOWFoQU9DMmdsVHBYVWJ2cGRWZFFFUHhFM3h3WEJSR1FERDRaNEdIdHhGME0yM0gtV3JZbDRhSi1JNVFrSUpSdnh6RUh5UUdoS1NmbHcxNE9SbTDSAdIBQVVfeXFMTWhJbTNiZ3dUakF3SmhKWmFNTmN2RmQyenF0TjI2ZnE3dXpoZ1VOSDVQZ0JmeFl5cDUxLXdjN29SVXFPa05WQVhoUk1KUS1WLUVSdXJMZTZpdGgtTjBFTmRCdnVoN2g1cTlWX2VGdlNGX183bF9ycjVSRXBHSXZUbFZLeFhMNU03NDYwX2J6TXA0cTNoVE50QnRDT25aS2d4dmtubmh1YUdScjU1NWtSTVhKVkdNLUVRT3prZGp1MWtXSEg2NWoyQTF5UXQxLVlxcHZn?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-31T15:00:29+00:00"
+   },
    {
     "titulo": "El PNV cierra su peor año desesperado por la atención de Feijóo pero se lo dejan claro: \"Sois irrelevantes\"",
     "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWZ4S1k1Qy1nNS1QUnhKNlJ2Rk9kdFRGaDhEdmFRZmNhcWpwWGVSaWpGczItN0xnRERSWTZhWjhRMC1yV3ZLb1JyYl9HREFHWGtibWRNVkdCSkNmR1Byc2RPamFOemtPb3hsUVptRHJOdVIyR0NTb1Q0cXNUbHYyazlR0gGHAUFVX3lxTE1OWHozV192b3BGeHpXeHlIYzgtc19XTERSTEJBNk9yeEdQYUlJRWg5Z3VTZDZBUm56TEhjR3N4MVFHZTIzbVdZRGh6MERjM2EtZHF1MmJEZmttOWUyVVplZlcxSXM3aWo0OWZ2WmNqLTd5dE56aGVIZTk4dGhSc3ljUWtvQ0xzYw?oc=5",
@@ -352,62 +398,57 @@
     "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZWpHMTVESlJmU050RGxqWFF0U3BJYjV3eEhQN0NuWDhYRG13azVGODZac3UxRlphSC13RGZWaE5QTkE1VHZCZzNCWlBLUk1yWWd3ZzlpZTRfQ3k4Tm5pYUdWdC1tQ3VpWU1tdFFQZi1FZWtXQllrblQyZVRGWEVCTFYwc3hiZ2ZaeGgzX1RPb1FJMW5FYndDYUVzZThzSlR5Q3o2aHJobk4wdw?oc=5",
     "fuente": "durangon.com",
     "fecha": "2026-12-31T05:00:30+00:00"
-   },
-   {
-    "titulo": "Cuba y Venezuela, el patio trasero de los negocios de dos exconsejeros del PNV",
-    "enlace": "https://www.elsaltodiario.com/pnv/cuba-venezuela-patio-trasero-negocios-del-pnv?utm_source=feed",
-    "fuente": "El Salto",
-    "fecha": "2026-12-31T03:00:00+00:00",
-    "imagen": "https://www.elsaltodiario.com/uploads/fotos/h300/06e4cb7e/L1720332%20copia.jpg?v=63941654639"
-   },
-   {
-    "titulo": "El PNV mantendría sus 12 concejales en las elecciones municipales en Bilbao, siendo el partido más votado",
-    "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbFlacWRzMm14YjUtcnVRaGY0TEdtMmRXNEptYXVDMzN3WVVPdk13SmlQVG0zdGRmUzRYWkdWRDhRRTFhNWNHQWh0UUJpTEVVdU9GX0VXcVUwQ1JmejVwaEliYVVYNWtYUE5OMjhPdjlUWjdLRVI4N0gxVGpESEZJRk9HZ0MwbzNVYkNfbG9XaTR1TFFwSmoxcW5nVnp0akdDVDdDbWxKVlJPVktjcHMybDVKTzgzcE5GVi1Gak03S2JhbzFhelNoTDRtRUVxZElkRHBMYk5yWkg4Z1VQSER3?oc=5",
-    "fuente": "ORAIN",
-    "fecha": "2026-12-30T19:42:30+00:00"
-   },
-   {
-    "titulo": "La encuesta municipal de Bilbao mantiene al PNV en 12 concejales y eleva a EH Bildu de 6 a 9",
-    "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQYkpsZ3VycFg5dW5NY3pTNi1XRW5DYVFaaF9YUzFYdWZLYW1DMFhyc0NVckRySUZtUnJZVG9PU0N4Qnk5N2REUmY0QVZiVEE0bXp1QWpmbHQyaV9QeDVOZTlrN1BLWGlOanBwV1o3YUZNanR2WVNVdXlRUWE?oc=5",
-    "fuente": "MONCLOA.COM",
-    "fecha": "2026-12-30T17:04:51+00:00"
-   },
-   {
-    "titulo": "El PNV mantendría sus escaños en Bilbao tras el cambio de Aburto por Hidalgo, según una encuesta de Gizaker",
-    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNFM0VGFIRFRWcDdxTW9SbFdFVmdLTVBva0lJY3NqN3prRjQ2TFlNNjJhRXkxNUt2LXBGcF91UmpzQjRTODNCOUtuc1ZZbkx5dEVpYnUzVEJ1ZHVOb1F2S2NRYnpiNHZmMmJsMlpsWHQ4QmM3YmhqVm1Tc0dNNUkwOVg5S2FRNWphWWZDdTVUZWoxTDc1N0IzSTV2WVROd0sxcVBfR2psMzJRdUN5VDdnZ1AxYXcwdnPSAbwBQVVfeXFMT3R3amVDTjM5akZmMk1MYUwzQVlsTUIycHlsV0c4YmNUMFJMamtKcUpoWUdWaDdhOTVmekV4cUJUbkxJS1Q3ZlE0WmJWYnVIdTM5YkRqcFNqMXVTZW1GeHJST2lMOS0yM2tLQUg5eUtVOFdBOWdtUDBRblYzTjVkZUJCZnZYS3RSc21aM0x0VnVaUGNuNjc0UWRQTmZpLTlXUldrN2J6VTBqcDI2SWNidFFLdkxHVmt0SFV3eDA?oc=5",
-    "fuente": "elDiario.es",
-    "fecha": "2026-12-30T16:43:06+00:00"
    }
   ],
   "BNG": [
    {
-    "titulo": "El BNG no asistirá a la reunión convocada por Feijóo: \"No facilitaremos el lavado de imagen de un PP echado al monte\"",
-    "enlace": "https://www.lasexta.com/noticias/nacional/bng-asistira-reunion-convocada-feijoo-facilitaremos-lavado-imagen-echado-monte_202612316b362ef6e379b114e4e9b8e1.html",
+    "titulo": "El veto de Feijóo a Bildu para su ronda de contactos encuentra el 'no' de Compromís, BNG y ERC además del reproche del PSOE",
+    "enlace": "https://www.lasexta.com/noticias/nacional/veto-feijoo-bildu-ronda-contactos-encuentra-compromis-bng-erc-ademas-reproche-psoe_202612316b369704182d56027dbe7385.html",
     "fuente": "laSexta",
-    "fecha": "2026-12-31T11:31:18+01:00",
-    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/15/81206246-7B2F-4513-878E-9033B63ADB1A/lider-alberto-nunez-feijoo_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+    "fecha": "2026-12-31T18:55:16+01:00",
+    "imagen": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/23/3715C1D5-E7AD-45C3-BC5E-970B65EE18B6/presidente-partido-popular-alberto-nunez-feijoo_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
    },
    {
-    "titulo": "El BNG planta a Feijóo y rechaza participar en su ronda de contactos para la investidura",
-    "enlace": "https://www.larazon.es/espana/bng-planta-feijoo-rechaza-participar-ronda-contactos-investidura_202612316b362b92187d0d4959c530ea.html",
-    "fuente": "La Razón",
-    "fecha": "2026-12-31T11:16:50+01:00",
-    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2024/07/08/B17A44D5-33BA-4C3C-84DC-A3F09F7C582C/nestor-rego-intervencion-xvi-congreso-formacion_96.jpg?crop=1440,810,x0,y135&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
-   },
-   {
-    "titulo": "El BNG planta a Feijóo en su ronda de reuniones y rechaza participar en «un paripé para lavar la imagen del PP»",
-    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMks0bFZIWVNQU1ZPOEhvMnhlakpNS0h2M01ITVZrR0ZiTlgwb1J6UHd3X254SGRSaW9NSlhESHVLN2VjZFFYMnJ1RmF3Vm5HSWdCbWhWbHdoTWhtN3lscnlDVVJwa3RSUUtGbXBhaHhOVThJb3pNY1AxZG5KZFFKSlFjem1fU290RXZIcFdlZ05ZZ3VBY0laV0k0RnR2cWFEa0lVVEdpeWU1OU9lZUZua2FJQjdDeUV4My0wNk1RWFJHVHNDb1R2NDRINktFdXVzVXFMYUx5Y0NmNkwyRU9tQjVWWdIB4wFBVV95cUxQWWhBWDk2TEdGQ0RGeXZnTXNfc3otMTZfeG9YRkh1ZGlCX3p0MWFUR3RoZWtZVE44NmJoRVcydy04VzAtM3BVTnFBXzhWdWxNV1BoQ19KRWc1azk0NGlfTUVWSmJLVTlGZXNoRzJuWVFYQ1pjMVZLLVFicmZUcVRtRVpKQjZxdUdmM1FzUzg0LU9ZWlZIUFZnQkJJTU54eU1TLWRiUjBXWGNuMVhYZ1l6SUNGRW1BNFBYekxmLVRBdGFtOHk2N2wxQm90dWhaU01UZUtDcDd2U28tb3NkSXNycWg3VQ?oc=5",
-    "fuente": "Ultima Hora",
-    "fecha": "2026-12-31T10:46:00+00:00"
-   },
-   {
-    "titulo": "El BNG rechaza la reunión con Feijóo y acusa al PP de buscar un lavado de imagen",
-    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONWo1d183TWRDOVBrWlBJbnhwbmJuUkdHcDlqQ2wzR3VlaUlTc3BObWJKWVVXd0tBVnRtaHdUa3l4QnlfRnd1YkIyRzVsT0xaVWlKOE80U0pFdUNMMTZKWVphV0NCLUI1cWhrX0JCam5DWnBkTmo5bVVEcGRxckhFOWFrWG04ZVlLd211RHE2M3EzSi1oQVJjeW5SYm9kd2tvWWw2YWwzcTVRWURWVHdZc1dsMjI5Z9IBuwFBVV95cUxQZ2JTNUliZm9zSUVuTXBYYTJuWU51NHlrM1E4UlU5elFIOG5ZTjcxeDZSeHJub3hCVEFUQ3VCZlB3eERMRGMzc2lTTHFwaGttcnVvOEVIdW9vYVNOUzNJUU9HZWlwMmNSMWRQQnE4SHNXOG52eUVfVGtpMDV5aUtlc0VxaHlRV1NoazhhcHB0aVdJT1ZlQWhPUGVtbUlUVFZwMENtZHlNbjlQMk5XcEY2dHFGakVzZm55SXVr?oc=5",
+    "titulo": "PSOE, PNV y UPN aceptan reunirse con Feijóo; ERC, BNG y Compromís rechazan la cita",
+    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMEI2SlZWUzdPcTNxVEtMTGpKZHJGZGhFSFFua21CVTdYOXNUMDZJdHBlWGpqMi03RVMxMW9lNkt5QjBESjg0MWU3aE16WnZoeEVhd0kwNV9JRUs3N1lPVzhrLWNoUDZvd2hkRENiYmZuLURUNHpTZl85TVdBLU5aZndLMGk2V2lBMUVZTmU4RWFZNzhQTzkxUTNMVHd2UHFYSzdKNzBza1JvRnhfRDM2SHVpdkrSAboBQVVfeXFMTVZaczg1SXZlOHJzQVNIeENLUXJPY2ZGcVJwX0lNcDdIVGh0Vy1YZVhqODkwZ3J4NnotR29vUHpIdG90T1Mzc1RHazJDYjU5Q2g4UlU1ZXZiRW9nTl9BdUhTU3pONjZ2SFNMMlh5bVdGTzBtd1lpU1BBLWRGcUlVcF94aGJab1loNnZlb2pLMTZDdkxVRDFCWmUzQXk2WDdjVnI0dDFyVU1FNmJuSFoxeE5ZZk5EdTFZMFpn?oc=5",
     "fuente": "Demócrata",
-    "fecha": "2026-12-31T10:42:28+00:00"
+    "fecha": "2026-12-31T17:04:34+00:00"
+   },
+   {
+    "titulo": "El BNG rechaza acudir a la ronda de contactos de Feijóo del 7 de enero para la investidura",
+    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa1UxMV9Ra2NHeDVLNU9VbjlFWXZqWmVrMlZJMGFEam54TjdGc25iUnR4M25xNktHMVQ3WVMyTVF5d05fOWRSM1UzRWxZTWlraHBkdWhuNjJBSU5MaTVNNFNzVU5FY3NvdDdoTmlwSm9vMXVNajNmT2RMdEVTMmFVTkF1dHNvQ3k5cnY2VFFBQk00ekhobVc5VnRUX21aclFBTXJseTNUdU1mNC1IOVZjY1RCMmtIeFRGczRnTFVQTmwyWEHSAcgBQVVfeXFMTUlNRXZPVWpYTmF3RGVvYk92TWhrZmNRQl9pVGZoNnNzYkxmcDVJS2RXUlQ4U1VycFVrOWV4N3B0MV9sZWk5ODVROVR4RVQ3dFdUcTZITGotOW1FUWQ4UWlhQ0lMd1ZxWENkajIzQnhsSmVqRDF4aFFXZm12c1VaRnZVYWlRMHBwc25TQXpMb0gwaGlQOXVfeDBBWi1KX2J1bGZOal9DLTMxRFNCeHlzOE9KR2ZTbGdjNnZ3c2N1MkxjaTNsanMtTVQ?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-31T15:32:55+00:00"
+   },
+   {
+    "titulo": "El PSOE acudirá a la ronda de contactos de Feijóo para la investidura y ERC, el BNG y Compromís rechazan ir",
+    "enlace": "https://www.eldebate.com/espana/20261231/psoe-acudira-ronda-contactos-feijoo-investidura-erc-bng-rechazan_496973.html",
+    "fuente": "El Debate",
+    "fecha": "2026-12-31T13:32:07+01:00",
+    "imagen": "https://imagenes.eldebate.com/files/og_thumbnail/files/fp/uploads/2026/12/31/6b364b1f26233.r_d.1017-572-0.jpeg"
+   },
+   {
+    "titulo": "El BNG se suma al plantón de ERC y no acudirá a la ronda de contactos de Feijóo",
+    "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAzQmxpMGt4V0UtNjVIc1B3d2lQNXV5RTVIWGJ1eW04eVVZTGtxbERHRms5NjNtNkg0Y3pJ?oc=5",
+    "fuente": "Howl.Link",
+    "fecha": "2026-12-31T13:25:24+00:00"
+   },
+   {
+    "titulo": "ERC, BNG y Compromís no irán a la ronda de Feijóo y Rufián critica que se excluya a Bildu: \"Mal empiezan\"",
+    "enlace": "https://www.20minutos.es/nacional/rufian-critica-que-bildu-no-forme-parte-ronda-contactos-feijoo-afirma-que-erc-tampoco-ira-mal-empiezan_7079476_0.html",
+    "fuente": "20minutos",
+    "fecha": "2026-12-31T13:12:53+01:00",
+    "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/30/6b0cb00a39b2c9-12974932.jpeg"
    }
   ],
   "CCa": [
+   {
+    "titulo": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y la \"falta de respeto\" del PP",
+    "enlace": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html",
+    "fuente": "El Mundo",
+    "fecha": "2026-12-31T19:06:37+01:00",
+    "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987399550892.jpg"
+   },
    {
     "titulo": "🟢Antonio Morales descarta por completo concurrir con Primero Canarias y Coalición Canaria",
     "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNblVpb2h2TnBxeVVXd3NPOE5wdFBwb0JtRDM0dy1aQ1JmOXV3WjJ2eEY3STBpcXExaWM1eVJkaGdUU1ZsalJzRWFJZXdTM2M2OGU5VXprU1dmNHUwdzY2ajVKaVhPME5SQ0dLZmg1SUwtY01PNHVYTEZMSkUyZjRVWWU1VExwRnM?oc=5",
@@ -415,72 +456,66 @@
     "fecha": "2026-12-30T20:00:00+00:00"
    },
    {
+    "titulo": "Clavijo dice que Feijóo aún no ha pedido el apoyo de CC para su investidura",
+    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSlo5Rnc5U1BaLWdwTENQU1FERGd0RHhPT2NoT3Q3X0JfQ2s4Q2pIa0twdTlhVGl4WlpDVUQ5c1ZmaUhrZ2hpb3RKRmxPMHRPNFRPUjhPWjFDYS1zeEcxUnA1Mzd1VDZ3d1A3X0g1bVRyanFrSzNYYVlhOWFXTldTZjhxTG8wN2V5RDlMcUJEU0JIOVZwRno1WDd2WjdOV2FBa0wyZmRn0gGrAUFVX3lxTFBjYUdETnRsaG9nMGRyZDRrdXNxVGFjVlhMRXA2c3JIVEpDOG5aU2hXMGxqMVFqblhVNmZIekdDYVhsQ3RjeHFTMnNNZnFjOUNFeVVxTVd2T1ZxRnRSRDJXRzczMWY5c3NmMG1oSmItbGFXNUFmLTdhaFZmMWgtam5RMHJMVmRhYjBfR1U4NWw5MmMyX0Rjd2dRQmR2WFlSRnRjZFJOeUp2cEpjRQ?oc=5",
+    "fuente": "El Diario Vasco",
+    "fecha": "2026-12-30T18:45:13+00:00"
+   },
+   {
+    "titulo": "Consulta en curso para proponer presidente en directo: Felipe VI se reúne este lunes con UPN, Coalición Canaria, Municipalistas Primero Canarias, PNV, Compromís y Frente Amplio",
+    "enlace": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOa01ZczNnOW95ZnlVYmpOMHBwSTRyWjBOdHhoX09BYUxOeWhMNEttWWlrV1dlYXhic3RrTk5ielZLN2Rzb1Fvb29Yb0ZnLWtodC1lNDJvYlFRVWtrU2l4ZktNQk44dkx6NnZ5bGZDZ203VzBacW93SmppTmJpd2ZlVXI2b2NhRnAxWTlLVzdITERXaUxWTWxzWFVEcnNjMWVMQ2pySFZJMUtMV2JLNTBmVDdmdnVYeEVxVFk3Z0NhY3RLckJyTU8ycDRPZXN3MlB2a25YR1IzUjVhZENUWUMtOWwzdXRncC0zZ2N4Y1loOHRhU25uOHhkc1pQSUhybFNpVU9zY3NoTXRKV2FRYUx5OVNUdWs3anhZNE1VVzJScDE1RjYwdUx6c0Nad2xPWWtSRTRmNA?oc=5",
+    "fuente": "Nuevaradio",
+    "fecha": "2026-12-30T17:30:17+00:00"
+   },
+   {
+    "titulo": "Clavijo: Feijóo no ha pedido el apoyo de Coalición Canaria",
+    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWjVhbWQyUXRmcEdyd2xxX05MYnFid1VzVFNLRUMwY01iWlBwNExRanhhSk4wMGU2NnlsZzV4eDJJSW93bTR3bDMyM2NyUE5Jd3dEMDZTUFZLR196QU54YkM2YURteFRqczFFcllSTnhQMC0xLW4wSnZTeDlIanNyNlltRnJaYmt1U0F0dHVlZUJUeDNLaDZVSXhaMzlqNDQ0Y09lTVVhSGVKUVlnR1lwOXc1ZVAxdWp6WFZHbHphR3dMQ0g2MVc4RFlpNWhXaE5nSWc?oc=5",
+    "fuente": "Teneriffa News",
+    "fecha": "2026-12-30T17:18:38+00:00"
+   },
+   {
     "titulo": "Clavijo asegura que Feijóo aún no ha pedido el apoyo de los nacionalistas canarios para su investidura",
     "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOV21DOVd2bHhGcFNMbm03aU4zVHM2NnZobzRjT2pVWjFkaklwUm95R1Mza0d5N1pHQW9oQTJSM200TDRPZkJxdXRUUFdXLXU1SF90Rko1MlBpQ0dyLUgtNlJkM1FGTGZ5TDRnSVVzV2c1a2Z2ckI3bWYxcEozeUJUclBFMk13anpvMGhwZERqMWVMNXNWd0xnVlZINldiZDktY2V0RHFEeEdjY0x6X1kyNjY0R3U4ZFdJbHFqZi1VeDNBd2ZNc0RhWEZ6X0s3LUM3ZlBZYk5yT3ctekxuR2V6WTQ1S2daaXFTS1lXOVJB?oc=5",
     "fuente": "Atlántico Hoy",
     "fecha": "2026-12-30T11:50:00+00:00"
-   },
-   {
-    "titulo": "Eloy Martín será el candidato de Coalición Canaria a la Alcaldía de El Paso en las elecciones de 2027",
-    "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSk1WQThLTU9EQnVyWUVYR3lLaWdNOEZpVEt2cXJMSVJzSVh0NlhJRGpybGZtWTdBSFBSd2tCOEFmXzJ5VWdSZjAtd3I2bV9odFZlRTd5MExnSE01cDRQNjB0VXJJWElYR3ZUaXR2UnNiSFM2WUhJM25ZNEY3bnJqbi11QnBNNkpGajRCWWlYVDN5WXdYaHRaekdOTzg?oc=5",
-    "fuente": "tvlapalma.com",
-    "fecha": "2026-12-30T10:21:35+00:00"
-   },
-   {
-    "titulo": "Morales se desmarca de Primero Canarias y Coalición Canaria: decir que no hay ni derecha ni izquierda \"es ser de derecha\"",
-    "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdFdKaW51X3VvV1cwYjlZVUFFY192a2VwOGxSaFM1NFVEbFc4b1ZlM1dEUnVubzYzbGIyUW13ZkZFcmpvbVlTcFhObFV6dy1YT0FvdWJpdDFxa3p4M09OQ0J5NnFNZXpLSm13VFZTMi0tRE9wbktfLTY4dmJvemhXdGd6OVBFY1ZmblZ1d2FkVlhwWkcwUHVELWh3MDNTRnZ0MWdNWndZSDNCbzlGdkF5OV9TS0N3UW1CUTVKNngxVE1RUTI5NnJOS3V6SDlyZ1NWZU9rczRaUnJzeTBRUVHSAeMBQVVfeXFMTThFTkdndm0tZTdVT1ZEN01DeFZKM0lyRzU3U3RoWWMwMUE3UE9LVjFpdkViVFN5UjA4TzBDQ2pZN3Q4RDhCSTgxZ3JNYVNxWmx1UGFLS201d19XVWRsQlJiR3NZOEliZzZUZDZ2ZTlmVmQ4aWtuTGd4eDZkOWVPSmxnamcwd3o0MW1za3VjbGZqbVRJSXNnZzNnVl9wbmxZQzlHOHZNOWdPRlBQQ2l5Vmh2ZTNOYkEtLXJoZTFKN0tnc25nY3g4SE12U3BjYm9RYVduc0NJdE15dG1qN0xDTzVfSjg?oc=5",
-    "fuente": "elDiario.es",
-    "fecha": "2026-12-30T08:09:19+00:00"
-   },
-   {
-    "titulo": "Coalición Canaria y Primero Canarias se muestran abiertos al diálogo con Feijóo, pero condicionan su apoyo a la defensa de Canarias",
-    "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNb3h5cXIyX29qNDMwSHdqbTltM2J5X09LQ2g1ODI5c1M2cWJncHdNQlF0cV9CRm9zcWNkRWtUTnBEMVZ1UDJjRHdVWlBBcGRkVUVZSjVlb0poc1F4NnU2d3F5NmFubHpSejVKb1lnNmNSTG5Ic2lWNHk2Z3c5UkhzaEk0TVdUSDFSV20tOEZoaVNqVjBtdUpWY2ZJb1dicEprVVUtbXJIQXRTNXB1eGQzZ0YwQV9aT3RCdlhOcm5RMkZkb3plb181bjJJWElvUXE4ZWJNaklPV0FtSkNoalBRcUhCamliczQ?oc=5",
-    "fuente": "RETURCAN",
-    "fecha": "2026-12-30T06:22:00+00:00"
-   },
-   {
-    "titulo": "Clavijo encaja su primera crisis de gobierno en Canarias",
-    "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzNktYSm96ODRXLTBWTXJuTlB5QUtSMm1XeU4zdUtYNjBQNElCc3Nud0dra3ZENFZIQ01fZ1AyenlHNTBHQzV4dTRjZ0dCZTVhM3VFNEZraF9ITzRjYjNLVWRqdnVQQnlqMHhaYUQ1VUJyMlE?oc=5",
-    "fuente": "Canarias en Pleno",
-    "fecha": "2026-12-30T04:43:00+00:00"
    }
   ],
   "UPN": [
+   {
+    "titulo": "PSOE, PNV y UPN aceptan la invitación de Feijóo; ERC, BNG y Compromís no",
+    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTFM0Z3F5WTRtdlk1SDM2emdfRmJNTHlLUUZndklzSkhEa3ZFR2EwZU13M19kS3djVzZINDRlbUJJekpNTkNRTHZJcnJLVXJXQ25mYl9FOGptZDdkeTBQeU1kVnFSODFvM3QxLWJLWmJ5d1ZjY3RlSzI3b1VLckt5UFBBd0Q4Tk1hQk9KQ2VLT3JwcUNIOXZXUjV4UmJfWDVfTDBzLVc1Qng3WmxRcS1zX0JxbVpZaGp0VjAtVFZxUHg4akJWaW90bjBpUjJpQmtLQklmdElR0gHbAUFVX3lxTFA4amhLQ25uUlF0MFNYLU1JSm1BeWdCRzlLVFYwRDYxdEh3MmFOeDlCaGxUeDdNUzgwUzNObDdKUmM3MkFaaXBULU5iMGk1UUIzY1FFRTgtOVg4NzgwTU1UWWljd1lIVHl4N01KQ1VqQzM2bHNzQWxuZktmbnNWYjZiRnc2SDlDdTNGcjlQQlREcEJSMFFTSXJKUGxDVUlOVkRrSktGMEszREh2ME9tM1V1MGUxUVQ0WnRfQmYtSnlXbHptSldXbjdIdkNIRDVtOV9WVUFkQ0txMGtITQ?oc=5",
+    "fuente": "Andalucía Información",
+    "fecha": "2026-12-31T18:33:00+00:00"
+   },
+   {
+    "titulo": "PSOE, PNV y UPN acudirán a la ronda de Feijóo, mientras ERC, BNG y Compromís le plantan",
+    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSkFfWmlCZnRKSFl0akc5Um4zWWR6NHE2T0c0RVZyeVcyV2RrLWRkYVlmaEhHOVhpVi1wbHJJUmxxdHRVRDdhZW81NnNFR2U3a2VKcGJmYlo2OGpXRWVKdnNTdzJxUG9qNjhCZ0lnLXBqRUFaUmhUY1czMzB4NEZYMDE0Z2hvWjJmZ2Fyd2NRSUZnT0pWdDMyVThENElkYnBnaWVGSUtrdV9KTVB1Qm5kRVVQWEJrbkVTTzlrYUswdFJhRDVNYjFBV3RKdFdZZkI0OXc?oc=5",
+    "fuente": "Europa Press",
+    "fecha": "2026-12-31T17:07:16+00:00"
+   },
+   {
+    "titulo": "PSOE, PNV y UPN aceptan reunirse con Feijóo; ERC, BNG y Compromís rechazan la cita",
+    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMEI2SlZWUzdPcTNxVEtMTGpKZHJGZGhFSFFua21CVTdYOXNUMDZJdHBlWGpqMi03RVMxMW9lNkt5QjBESjg0MWU3aE16WnZoeEVhd0kwNV9JRUs3N1lPVzhrLWNoUDZvd2hkRENiYmZuLURUNHpTZl85TVdBLU5aZndLMGk2V2lBMUVZTmU4RWFZNzhQTzkxUTNMVHd2UHFYSzdKNzBza1JvRnhfRDM2SHVpdkrSAboBQVVfeXFMTVZaczg1SXZlOHJzQVNIeENLUXJPY2ZGcVJwX0lNcDdIVGh0Vy1YZVhqODkwZ3J4NnotR29vUHpIdG90T1Mzc1RHazJDYjU5Q2g4UlU1ZXZiRW9nTl9BdUhTU3pONjZ2SFNMMlh5bVdGTzBtd1lpU1BBLWRGcUlVcF94aGJab1loNnZlb2pLMTZDdkxVRDFCWmUzQXk2WDdjVnI0dDFyVU1FNmJuSFoxeE5ZZk5EdTFZMFpn?oc=5",
+    "fuente": "Demócrata",
+    "fecha": "2026-12-31T17:04:34+00:00"
+   },
+   {
+    "titulo": "UPN apoyará a Feijóo en su investidura: \"Nos vamos a sentar el día 7 y hablaremos de temas que importan a los ciudadanos\"",
+    "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNb1FTeFlDMlYzODVIZHpWSExzVFBmSWFmWmpuUTRnUjZHaWkwem1yRXFJdXByNzhiYWxIUFZVV0JyNDlPa2ZaNFVJeURKYVlXUzdhUDhieTJZazMwYUwtdjRvZWVNRXc3X1NFVDJ2X2pmZmx1dy1CdDAza05GSjBZN3pOUjN3Y1NpczV0bDB1M0dXNlVObVVHbXk3amprbklLWXNEaG4wZHhpTm1EV24yU1p3MjZOLUE4N0hJX1BqSGc3eTVNMmNseHE0cGF1MlQtbC1jZUtxSjhKQlREYl9hT1gtcXhEclpaZVBndjNNQ2REUEtFaGJkS1FYWDdpcGFsUnl3c1BpVE81dGvSAYsCQVVfeXFMT04zdUM4c0RILXpSMXR0Z2EyY0FKWmFlVlFENVJ3WXRGd09LaHFSc0FzVWROQXU3NVBZVUNSSFRxeDhMa0Y0WGhRMkVGQ0dUTDF2WWVva3ZEQVg3Mi1DNGZBaG9yS0RPLUNPZHFIaXJMWm9vWVQ3UWZjTmlYaGFmOFd3Ny1ONVJhVlBscDJrcVV4WW4wLWhXVTlEaVVQS1JVYnc0d0ZUcXN5SDBZendEZXdRenBqR2k5Y0ZmaEdtNTNDWnhqdWtoOFdCczlqNUZrZk1GOUxlOTZhcGNPLVZJTU0tdVlkZDM4MkpEM2NYTlFIYW5lclE2Y3Rtc0tYbkFTTVJBMGhCOFRWcWNN?oc=5",
+    "fuente": "LaSexta",
+    "fecha": "2026-12-31T13:00:43+00:00"
+   },
+   {
+    "titulo": "Consulta en curso para proponer presidente en directo: Felipe VI se reúne este lunes con UPN, Coalición Canaria, Municipalistas Primero Canarias, PNV, Compromís y Frente Amplio",
+    "enlace": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOa01ZczNnOW95ZnlVYmpOMHBwSTRyWjBOdHhoX09BYUxOeWhMNEttWWlrV1dlYXhic3RrTk5ielZLN2Rzb1Fvb29Yb0ZnLWtodC1lNDJvYlFRVWtrU2l4ZktNQk44dkx6NnZ5bGZDZ203VzBacW93SmppTmJpd2ZlVXI2b2NhRnAxWTlLVzdITERXaUxWTWxzWFVEcnNjMWVMQ2pySFZJMUtMV2JLNTBmVDdmdnVYeEVxVFk3Z0NhY3RLckJyTU8ycDRPZXN3MlB2a25YR1IzUjVhZENUWUMtOWwzdXRncC0zZ2N4Y1loOHRhU25uOHhkc1pQSUhybFNpVU9zY3NoTXRKV2FRYUx5OVNUdWs3anhZNE1VVzJScDE1RjYwdUx6c0Nad2xPWWtSRTRmNA?oc=5",
+    "fuente": "Nuevaradio",
+    "fecha": "2026-12-30T17:30:17+00:00"
+   },
    {
     "titulo": "UPN tacha de grave la entrada de la Guardia Civil en Medio Ambiente de Navarra",
     "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdGVSTUNhY18xdWowSkp0YXNtX3BvQVgxMGQxdWJWREpMNU5wYnA5eG5DaFNuX19PbDZPNURqMUM1RHpyTFZ5ZTlUV2otQ19mZ2JYSW9HeXJXcDZUVE8zdFlHanpGVVZJVk9hWF8tVEN4ajRaYWp1enVfTktCRmFyUFpKOVFxUVA2N0djMENtM09wVkx4aWRHQnJBaFJRSk5RUkZVMG5FR3V5aW0zSnJERkZOV005QlhmOEFtWDJKNk9FNGZFWnlSS2xHQdIB0AFBVV95cUxPRE01N01uQUcxM20tdGpKRFV3ZDVKcEkxdS1sM0YtdVhKQ0RmUVV3RWZMOTlxQ0FFQVF1dVRKUDBtWm4wcTF1QWg1RDJ6SlVGZTUwUkdYUVV2RVA2STRLQ0h3b3RDRTlCWnZ1QkJxWWdXQ2RJTFk0Nm5IMXVmTElHQ25WWFJhU0JsLTFBYy1vcElxTU56bW5HdXFiRGwtN1NaSHUwUkJPcy0zQXlfcUlaWXJUYmdxeDVOcFplWS1fOWo4bUl2alJyUWdXWFBKYkxi?oc=5",
     "fuente": "Demócrata",
     "fecha": "2026-12-30T13:32:34+00:00"
-   },
-   {
-    "titulo": "Saiz dice que UPN \"se pone al servicio de Vox\" con un \"cheque en blanco\" al futuro Gobierno",
-    "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbUttRG53MGJMQXJPTVFnNEtSeWJ3WkFLcXRGMGpYMllhWXZOT25WdXhRX1lNQnpsOW5qNVpacUNodzgzNTl1RUVZaDUwZ0RudXFFZ0swdTZDalZ4UTd6UVpwUFJQLXk1UTZOd3RrNHI1VDRJSTZ4cXNFa1gwTURIeTdKR0RoQTF4bHZJazA0enA4WjJzRHBIVGt1WdIBoAFBVV95cUxON0NaclpwTTJDUjc5SmFmTnZiSXJLNVQ1Y184MnM5MG81cTB3Szk4TGJ3U200REx6V1RKUGtsNXgzSUhGSl9YUG9ySVNEenpNa0lncTBNWXhybldFeVBGaTBHUE9PNmE1V0k3blM2RGtPY1hCcHREb2d0X0pHam1yelI1YkZBdUFiMkVEQTdsY3pwTWJnWlpxOWRRTm1yQkE2?oc=5",
-    "fuente": "Noticias de Navarra",
-    "fecha": "2026-12-30T12:00:12+00:00"
-   },
-   {
-    "titulo": "PP, Vox y UPN suman 187 escaños para la investidura sin un acuerdo de Gobierno cerrado",
-    "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWm5DalZlTF9qR0p3YVhKTkdpUEVDX2dCRzdDMHNkM0pweE9iSDVVcXhrR0s0NHdINVNiVjJqcWRCSG95dWI5Z0ozUGl2WmE2MjZjS2d6ZHFyYm9zdkNoVkhLU0J2YW9GSnpzaVdYZU4xX0VXdEdQUmo0eUNjSjZKcGZLUXZ5NzFaUFJFb3JjU2d2dk00WXhzbThsVkd5cHAzTlk4U0tRakU2NEkycmh6RmxvNXdSZDJiN0lELWE1Y3NUSWp2?oc=5",
-    "fuente": "El Obrero",
-    "fecha": "2026-12-29T23:20:24+00:00"
-   },
-   {
-    "titulo": "Ampliación | Álvarez de Toledo consultará con Feijóo, Abascal y UPN la fecha de la investidura",
-    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSllVLXZZamtzeG40OVJfbndWa0xzRnZGcy1hODQwY0FvRm1GT2FIaVZHTGMxRlREUUdrYkxEeC1tTzJla0RzYzFseGFHYlFsSUpfVWU1Y2dMa2pvNWx3N3ptRkpOTXJkUE5tQk1Kd0UycmVfVGFJM3NUZmF2b2d4SG56WVVoNDhXTC1MeHlnUFVUOGZLeVIzZVNINUhSQlJRV1dkbl9mZndMck1FaFFDd2JkMl9MdlkzQ2tMVTd5ZEN1SnQ2WTdtbUdfQTRneGRRN3Z2SHlsWEpjSE9O0gHiAUFVX3lxTE82Uy0tZFQ1R0xSRU9HaTltM29LbHFyelRkbjJETGtkTmRQMVNnRXNXRFhkTE1FWmpJNEFIOUkxSUxyWDZZYmV1dW9kVXJUOU8xcE5aTW1uMTFXbVFpNm1wMVRvNDI4N3ZCWmJNdU4wWGhTdUNqZmZmNmhyLTJxMG9paVd2d05VUkVRdk02NzdPU2V2a0tJcVdiaGlKcnFXTFlEQTc1RjVZRmNjVzMxNDFnSVNfczhBbDNRalpoZVFQOW00QkVvUUN0eE50WlR3RjA0Y0tKMm5vam54WERqb3dWQXc?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-29T14:46:36+00:00"
-   },
-   {
-    "titulo": "Álvarez de Toledo consultará con Feijóo, Abascal y UPN la fecha de la investidura",
-    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWm15WlpsYlp5a0traGJYUlRkVUtvdm5sSkZjVURUVGpqbk1jQk5PelZjS250dlEyck9UNzZVQjk0YUgxX2JaODRMSnJValpMb2RITEp6dUdhTF9kM29iUDJNdGJsOWQyQTdxbjFkdldYZXowa2JtdWxXX0U4NHB2RFV0T2dpZHFlZTFuQzF5T1Fyakx1dk9DSGxhbXNDYlo4RzNjb3BzRExrc0pIZVlqNUlZUmhZQdIBuwFBVV95cUxNWm1EZ0txcDhQLTNTSE1PaktiT3huQk1jTVNNZ3JMX2Y4czhMNFNwVV93TEd5NHFGWnZleUZKTmdEVFQyU0t2dEFORjEtWF9VeHpfTnVOWldNNDhmbHMzUEpxUjVoOHc3Q2Q4QkZTQVloQVpzWnZ5MUxscnJ3NnVRN25sQmNMZUNtamYwaXFHMFg1dFN3NUxEbkhIUmdnU2lkcEQzSjhtLXlpOHM4QkJCbVZLSU9oMkRuNnhV?oc=5",
-    "fuente": "Demócrata",
-    "fecha": "2026-12-29T13:48:26+00:00"
-   },
-   {
-    "titulo": "UPN pedirá a Feijóo que reconsidere el recorte de subvenciones a los grupos del Congreso",
-    "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSllRcF9iSXlKVnlRT2ZrOTQ4X2RqeWVqWmVRcFlla2djYm1Ud1hlNlBUaHFPRVlneFZXMm9qZ2pkclQzaFhpMnhDcFUtRTJKZWsyNEtRV1lJUDNnbkVkOWZrT0pQUTJjMk5KQUhUQWZqVzJVTGRXOVprOWdHT3lNLUVB0gGCAUFVX3lxTFBVMGNxaGpjN2ExU0g2TlpGbHRvLV9FNGdxRFZMTnptM3dfT29wVEFZRDNwVnFUdzZyYW1VUVo5VlJlWXM0QzFxRHUzYk1wY0tqSmxaaDh6NWFfLXdfREl0YjJIR1VTOENGNkwzZnRLX0dNMEZkemxMNnFNbVB3MXZMM0E?oc=5",
-    "fuente": "El Mundo",
-    "fecha": "2026-12-29T13:14:15+00:00"
    }
   ],
   "AC": [
@@ -512,6 +547,32 @@
    }
   ],
   "AA": [
+   {
+    "titulo": "Adelante Andalucía califica a Vox como \"herederos de los asesinos de Lorca\"",
+    "enlace": "https://www.larazon.es/andalucia/adelante-andalucia-califica-vox-como-herederos-asesinos-lorca_202612316b36662fca3ee244ee1150d9.html",
+    "fuente": "La Razón",
+    "fecha": "2026-12-31T15:26:55+01:00",
+    "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/11/17/29F64F67-9E85-4711-9EFC-6F0E557D0BF2/lider-adelante-andalucia-jose-ignacio-garcia-simbologia-andalucista_96.jpg?crop=1041,586,x0,y134&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply"
+   },
+   {
+    "titulo": "Adelante Andalucía ataca a Juanma Moreno por su mensaje de Nochevieja en la casa del poeta: «Gobierna con los herederos de los asesinos de Lorca»",
+    "enlace": "https://www.abc.es/espana/andalucia/adelante-andalucia-ataca-juanma-moreno-mensaje-nochevieja-20261231115739-nts.html",
+    "fuente": "ABC",
+    "fecha": "2026-12-31T14:35:04+01:00",
+    "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/ignacio-RKGCyoNDMikozftTSCIGFnK-1200x840@diario_abc.jpeg"
+   },
+   {
+    "titulo": "Adelante Andalucía arremete contra el discurso de fin de año de Juanma Moreno desde la casa de García Lorca: \"Gobierna con los herederos de sus asesinos\"",
+    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTmNpaEFlNkdDWFF0QlYtQW93YW80MHpVeFNPcGxuSS1MYzFvZ0VxVGJaZjc3eEd2T3JQMm5Gd2hlLWY4LVNsSElLV201dV9kQ3ZZRkhIMEFQTG02dTE2a0dPdi10MkdFeTNXX0lzdFJTNjJSdFpuYVliWUt5VV83cnBDT2U5NE9xUUxqR2VSS240M1luLUVIZDNRZUtFTlVyRjNYTHZHN0c3ZE1sYXpmMGJTZVdUNmtONDltaDdfR3ZQSUd4TGfSAcsBQVVfeXFMUE5MRTBra1ptbDdfNVQ3V01wY1U2QUV2eFBwcVdQempfUVdoTFJJRGI1SHFXY3A1RGJDY3ZZOGtGYTA4SzZhX1FoSXJjVm9RMS1MRy1XeTFUdDF3Ynd5cnlldno0NWZNUWpCSHJtSXpwdXpCdFFTbHZGTWw2c3Y0djN2WVRPREhsZmNGY3pvTC1kUnFSSHpuUkRlbmNtT2txd1FWWks4Znp6UDhVZEo4RGNpN3hYbmVlV0hWdldMWjY3QkZ4OHd3M0FUYWs?oc=5",
+    "fuente": "El Correo de Andalucía",
+    "fecha": "2026-12-31T10:24:20+00:00"
+   },
+   {
+    "titulo": "Adelante Andalucía mira a las municipales tras quedar quedar como cuarta fuerza en Huelva el 29-N",
+    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSHJKTkl1SFJtWGFnWUctR1dpN2UxRVQyeU9VY0l3NXF2cWFaLTlxdGFPSjVpX3dUOUc2TjdoTDFzYWxHUWFUTFZSQUg3eEhja0t0emZIUUgyemoxbDJlN3RXQmJuWnhEbGdkc3VBdFhFME01aUQ0UjgxSGJkSUJ0QlRVVDBuTzRVX1dkVjRlUWNzbGpNajZVd0QtZVNQTWNHR1RMbEd3aXBuR04yRk81X3A1eUdUOFZoQlN5OWVvbjdpWXRmRHVpTmU3SnA1MGhBTnlnYlN30gHbAUFVX3lxTE1CSEpLeWlZcEVKTGlXLU8tanhKemJNTURDOWhGU1N2a0s1RVVOR01kV1ZNTkRfSjZZcUN5RUZhXzVnQldDOXBZQ3czdWduNEh2YXpiOEYxT3NSWVZGUncyMWp4RWRpY2IyR2E1clpxVWdfWHpJWTRBMXlpV25OU0VaeDdTYnhDTGVva0FuRmR6ZkdoRkt4WnREM19WbXgwajkxOWQ5ZEZKZV9LREtvTkg3d0JlWElBc3Vsckh2SzFSbUVOLVBQM3BvQXZmQXFMek5vWGI2NXFvSUJUbw?oc=5",
+    "fuente": "HuelvaHoy",
+    "fecha": "2026-12-31T09:43:45+00:00"
+   },
    {
     "titulo": "José Ignacio García será padre en febrero, tras el año en que Adelante Andalucía llegó al Congreso",
     "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMVpCcURJTXZWcHJLampEcV96TnFLM2s3aDBrVDF0S1UtUE1OTUFWU0V2OFZSWFM4OEpfU25vbjIwZDBpbGgyYm9icFRDZGVHanJBNGh1WHFSTHlrOFNYaE5NZFhSMHgzbzJWMWc1QXZkVDhEcnpnYmYzdkljdkdtWllkZWsxTHZyYzd2eHVkdVFURkJFbkhfR0VpalA4REJEanlRTlRZeDNJZmNtU1NLZlM1dnpJSWlFaTZxSDM2aktvaEtZZHRJ?oc=5",
@@ -555,12 +616,6 @@
     "fecha": "2026-12-30T14:36:20+00:00"
    },
    {
-    "titulo": "¿El Gobierno de Sánchez autorizó el envío de 388 drones a Cuba pese a los avisos de EEUU?",
-    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUZVd2dDdmk5UW5DaXN3M1VtR0gtZDdSMkVPZjBnYmtoYldraW9aZHFYSmdvOUlSZDduTnFtOVk0a0dpa1dQbFhwUFlfUlJTU2xDSDdCZXJwWnNlaFY1NVNDLVRBdm1lUTY4UEMwTHAzTHQ1R3ZWUHVhY3dJMnlCUk96NG9OdWowT0owOVdVUlluVi0tT1NiV2R4Z25lZGpsVm94cU9STlpQeWJ2WllhN3lfZEdYTmJyeHJpYTB3?oc=5",
-    "fuente": "Maldita.es",
-    "fecha": "2026-12-30T14:36:09+00:00"
-   },
-   {
     "titulo": "¿«Moncloa se ha gastado 645 millones en ensalzar a Sánchez»?",
     "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ2ZEczNnT09oUWEtSzB6b1RjRFBNYUdsS1g5VDZHUFFwS19NQXBWWHZvZkl6R0Y5clR3WHluRDl6Y25nbUNwSElqQjVXODQzVFNEbi1BaEZMcmhlc0Nfb3pUVm9PR1NHWnhrM3o1Yml6cHBrbEFOS19zbWRDeF9JbkljNFg3Yk5Pd3g5cWtOTXE4RWxy?oc=5",
     "fuente": "Maldita.es",
@@ -571,6 +626,12 @@
     "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ2hXeUFjUFY5Q1Bpd0gyWjRQczFFOFJUVU8xc3l2YkFydS1UTHRhSE5rRHBONmRPVDVLZEtsWjdFN3BQWUdPYzBSUmZlYU1TS0NvWEVaTllpeFYwZG5VUWhrYVhseTdrTDRfOER2YjV2RXF2RlJLeGFMZ2hwOXV6TlR1NmhBcjlrcTlSUWEwUlFTd2hXbGlhd2pMWHVRQW5SSHN2OWhwR0tlbFZQQkRfb2ZUTjM?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-30T10:57:32+00:00"
+   },
+   {
+    "titulo": "¿«PP y Coalición Canaria van a juicio por negarse a presentar las facturas de los 300 millones que dio Pedro Sánchez para ayudar al pueblo canario que aún siguen sin ayuda»? · La Buloteca · Maldita.es",
+    "enlace": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPUWZyRXM3clFydXhXVFBoUnJvWGFaSFZweVpiWWtCd0NYdFdfel9XY3Iyd1VTd2hjdWdaeEhXQjRUWEJMNkZLcExUemd4NF9WWXZBbnJwcUtCc2R2WEpfQmdZZ2VkNVY0dVF0d3A4U0swaHdZbXRUUmJxN21TUWFhSEpHSkpjWENUSjZRWGlMTGg0Rm94Z2RYVDhDbmRkbkZSVTQzUXlYcGlmSDRvVVNrN1FncXFHUTNic3dkOXlSUlJSanE5R1c2aUtPRm1kX0pUY20yTzBmN3kzcGlRM2JXTFQ0OEIwRlRCVFMyQkdqaVZERzBNUXFZYUxaa2ZyX3ZHRS1Ka21DeWNpeXUtbHJoT2poMVhBczhPbzFZbTN1NE5wdkFnWDZkaTlzbw?oc=5",
+    "fuente": "Maldita.es",
+    "fecha": "2026-12-29T16:36:45+00:00"
    }
   ],
   "Vox": [
@@ -593,12 +654,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQWU1yYXNPT0ZZdC16MUxxc2t2RWVFakx4LXQ4WDRlQkl6WTNMVUd0angySVVLMmtOeGhOVXdYaVFEQ29qNWVGSGlaRWkxNjBqdXBMelhnWlIyLW8yRDJQX19IUXJBTFVMY3YyYmZuRW4zN2pyUU9mQVYydzZNRWRDbkVKN0tYYU5LNUxYZ19zSGxfSXlHS1FaN2gtQ1NHc2xMcjVRZDl5ZEduTmFpMjhiRnNpSzROZVZRSTJQblhtRkhJX1RHZ3VDTkV3UW5hREJnaGYza1hxck5VbWdnOWdYRVk3Ql9RelZmV3pMOHhXa3BjeXNMQ1U4dUFicGVoOWc?oc=5",
     "fuente": "Maldita.es",
     "fecha": "2026-12-28T10:56:40+00:00"
-   },
-   {
-    "titulo": "¿«Yolanda Díaz despide el año en el hotel más lujoso de La Coruña: Un menú de 300 euros»?",
-    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWRfaWRGYlFiRENrUzFVWnAyT1BfMkYtUThLWEhyZlNmMUFlb3NvNmhlTi1mcm90OUJFWVdDQlptRko3Wk1nWnBBaGJCb1F0VVQyNnFRYTM1eV8tM2tvU3B5eDNKZzcyUnFtZUNWVlVNZmNBejdFakZMeDVIRkd3MUw4aEZOQk1tQURMRG45cVFNZEpYS1ItbjVGQ1Q4OV9vVDRIeE52NUt3TUYxOUg3eEVlcTNwYnF5M3c?oc=5",
-    "fuente": "Maldita.es",
-    "fecha": "2026-01-05T13:12:50+00:00"
    }
   ],
   "Podemos": [
@@ -687,12 +742,6 @@
    "fecha": "2026-12-30T14:36:20+00:00"
   },
   {
-   "titulo": "¿El Gobierno de Sánchez autorizó el envío de 388 drones a Cuba pese a los avisos de EEUU?",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUZVd2dDdmk5UW5DaXN3M1VtR0gtZDdSMkVPZjBnYmtoYldraW9aZHFYSmdvOUlSZDduTnFtOVk0a0dpa1dQbFhwUFlfUlJTU2xDSDdCZXJwWnNlaFY1NVNDLVRBdm1lUTY4UEMwTHAzTHQ1R3ZWUHVhY3dJMnlCUk96NG9OdWowT0owOVdVUlluVi0tT1NiV2R4Z25lZGpsVm94cU9STlpQeWJ2WllhN3lfZEdYTmJyeHJpYTB3?oc=5",
-   "fuente": "Maldita.es",
-   "fecha": "2026-12-30T14:36:09+00:00"
-  },
-  {
    "titulo": "¿«Moncloa se ha gastado 645 millones en ensalzar a Sánchez»?",
    "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ2ZEczNnT09oUWEtSzB6b1RjRFBNYUdsS1g5VDZHUFFwS19NQXBWWHZvZkl6R0Y5clR3WHluRDl6Y25nbUNwSElqQjVXODQzVFNEbi1BaEZMcmhlc0Nfb3pUVm9PR1NHWnhrM3o1Yml6cHBrbEFOS19zbWRDeF9JbkljNFg3Yk5Pd3g5cWtOTXE4RWxy?oc=5",
    "fuente": "Maldita.es",
@@ -709,9 +758,45 @@
    "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PcE5GdHNoS250dDZKZGRaenk0eEV3QWE2V2RTbHluUlJJY1VBNDhSS2pmaGNlVkdSdHI0MHZ1LUhMX09NYmZIRVJvcERvMmppcHVNZ3JzZGF3ci1yR05FM2ZvN3doWjBHZkZpZHRfWlNKZVE?oc=5",
    "fuente": "Newtral",
    "fecha": "2026-12-30T11:34:25+00:00"
+  },
+  {
+   "titulo": "¿«Pedro Sánchez es elegido por 89 países para ser el próximo presidente de la OTAN»?",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ2hXeUFjUFY5Q1Bpd0gyWjRQczFFOFJUVU8xc3l2YkFydS1UTHRhSE5rRHBONmRPVDVLZEtsWjdFN3BQWUdPYzBSUmZlYU1TS0NvWEVaTllpeFYwZG5VUWhrYVhseTdrTDRfOER2YjV2RXF2RlJLeGFMZ2hwOXV6TlR1NmhBcjlrcTlSUWEwUlFTd2hXbGlhd2pMWHVRQW5SSHN2OWhwR0tlbFZQQkRfb2ZUTjM?oc=5",
+   "fuente": "Maldita.es",
+   "fecha": "2026-12-30T10:57:32+00:00"
   }
  ],
  "polemicas": [
+  {
+   "titulo": "Los nacionalistas torpedean la ronda de Feijóo tras el cambio de 'veto' para la investidura: de Vox a Bildu",
+   "enlace": "https://www.elmundo.es/espana/2026/12/31/6b369581fc6c83935a8b45d4.html",
+   "fuente": "El Mundo",
+   "fecha": "2026-12-31T18:09:51+00:00",
+   "partido": "Vox",
+   "imagen": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/31/17987393981430.jpg"
+  },
+  {
+   "titulo": "ERC, BNG y Compromís no irán a la ronda de consultas con Feijóo por el veto a Bildu y por considerar que es una \"propuesta hipócrita\"",
+   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYXVDbjBxU0JYTVFzaXB3bDN6eUQ1aUpFcGhUc0RwaFQ2eDVpTG9VWkppU1JuTkZ1bmNXMDVsd1doMjVKNWxwdlc2VGZIRjNvU1RsOFJXUW91b0JzdWJfWXp4QlZaZEVtM05ZREVSQlAwNXZ4ZWQxdm9JT0hGeXhJV0I2R2Z0dndVWkxGN3AtbTBOb1VKeUVuTzRzSkh3U2kzTURGdkpXLVpaaFMzYWk1OWdCSHJrcnZCdEJNZDJtS0rSAcYBQVVfeXFMT3RtcFFER1FnY1JRcC1EbHlRTFVsZHo3N2htSFY3UDFOaDA4MXQzbEk1bDJHbHJzaVY0RUN1NXc3aTRDcy1CU2RmYk9pWm9KN0Zhak1CbFdrb1FQdV83VXI0NnRlVm53VVROZ3JfVzg0Sm1Sd3VCYzdzUEZDdnlpY3JWSS12aEFIUVl0bHhBb0ZRekdOdW5VcElpMGx3VnVHVjN4THFlaUNlYU5uXzkxNW84U01TY0VqdHBtSUN6SUV1T1RYMjNB?oc=5",
+   "fuente": "Diario Público",
+   "fecha": "2026-12-31T14:41:10+00:00",
+   "partido": "ERC"
+  },
+  {
+   "titulo": "ERC no acudirá a la ronda de contactos de Feijóo por su veto a EH Bildu: \"Mal empieza, ningún partido debería aceptarlo\"",
+   "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwRnVaWXlqQ0JKbE02RW9KMThudWhxRjh2UnFsVjlzSHRBa0x2bnJhenYyVGFLU050V1VKWXR2dDhqVFNZcUVZa1cyTm1LTEJPdnczY3ktd29FR0Mwb3c3RnpFdmU5WDdicVRXQmY3SVRKbUhVMF9hZy1ZMEbSAXxBVV95cUxNbnFHWkVCbGlCYjBSR2gwdTFDZFE5WTVPbm5xSHRMdEVOajVsX28taGFpZkJWdVBWMWxPcmdjbW5vdzR6MHF6dHVXLS1OUGRSdmsxcjNxMWoxOHFudDRXbXpIYTZ1NUE2MjFPVi1Qem5VdVk1N0poUDdFMjVm?oc=5",
+   "fuente": "El Mundo",
+   "fecha": "2026-12-31T14:18:36+00:00",
+   "partido": "PP"
+  },
+  {
+   "titulo": "Rufián se abraza a Otegi: ERC plantará a Feijóo en su ronda de consultas por el veto a Bildu",
+   "enlace": "https://okdiario.com/espana/rufian-abraza-otegi-erc-plantara-feijoo-ronda-consultas-veto-bildu-21498204",
+   "fuente": "OkDiario",
+   "fecha": "2026-12-31T13:17:27+00:00",
+   "partido": "Bildu",
+   "imagen": "https://okdiario.com/img/2026/12/31/1003742731060_15703205_1024x576.jpg"
+  },
   {
    "titulo": "CCOO exige la dimisión del consejero de Vox por los centros de",
    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMWFseVNIbi0wMllfVTFNNndXZ0d6M3RSTHJEbzFWSTZKbmc1YXVod05pM0JucG4yZjY4WGVZa0xxd2dHUXYxYlk1dldTMXprclotUUdRaVV1VUFQU2hhMVdjYzlqZkNtTE9Ec3FlZkpDZEhsclFlUHR6dVdfZzlacHlqYXdSVGNtbU45ZzRJWS1CS05xdnRHYUxoSHNNWnM?oc=5",
@@ -762,32 +847,11 @@
    "partido": "Vox"
   },
   {
-   "titulo": "PP y Vox, al borde de la ruptura en Sevilla mientras Feijóo y Abascal negocian el futuro gobierno de las derechas",
-   "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5odkR1aVlidzljTE1zNTBZWEZZWDd1WUdlTllXTlFWYXhDWG16RXYyOGpTLXRtUmJPbHZZTi0xNXBlNVRoMzFkaGlZM3NEZGhVMnFEbzZTVC1KeWJoT0s2SHJhbjQyR2h0TzdjQnlwcnJJZXV6RV9xMEE2SXVlQdIBfkFVX3lxTE5KVHhjSUdVVVpBUTlZYlNpUnFfZDY3czNhUUJJNGpVVjFSVi1QN2ZBYnBnTFhBWHR4OTNRWGs2VnRnQms3WVlnM2lMZ0lCWkdGeXRlVGpQT0ZSNWoybzlPdjYweGNxQmxvV090LVk2T2dRMW10WmpTZGFaZG9hdw?oc=5",
-   "fuente": "El Mundo",
-   "fecha": "2026-12-29T23:01:00+00:00",
-   "partido": "Vox"
-  },
-  {
-   "titulo": "Oskar Matute recibe con \"orgullo y satisfacción\" el veto de Feijóo a reunirse con EH Bildu y le tilda de \"portavoz del bloque reaccionario\"",
-   "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMmk1M1BQTWpESHpqd3o4c2I0TXFwZjNtN1JROHRCZzNQMlpaSHdOaVpOQXpFS0YzNUF1eXZUWHNUUm1TREdpZnBpYXJvTHRWMzl1RlNKQ1NaUlFjZGplQ3pHT25JOW05d3Zob3Q1eUNkOUNDRF9uUFA2NWFCMUZKbmhlYXN3NUhSWHJSSWJIMWlnUDFxaHo0LWNVUXB4WlpTQk8wQ2MyWGpzM0x1N0p2TnF2ZlhnbnBORXpSLWFDcnRPSGJ3dklwR25fbEk1ZVB4WDdFR29ub0NnV0xtSjZ1dDdGOU1KakhHSDRRQzk2SXp6Zy04VXl0ZFZ1MEIwOTFKdUNEVkYtYjlCdw?oc=5",
-   "fuente": "El Constitucional",
-   "fecha": "2026-12-29T19:31:37+00:00",
-   "partido": "Bildu"
-  },
-  {
    "titulo": "El PSOE pide al juez indagar en la \"procedencia real\" de la financiación del partido de Alvise tras el arresto de varios empresarios",
    "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV2Fvd3NLODFzRGVtYmhud3V1UXRWeHh1cG9zTFhid09pa1ZKR3plb1JLMzItRHpad2JhOGFPR1o4VE9xcUFxZUlLc1BrbkI3NXdkblVfdnE1UzR2SVBqM1FjWXRjcVAzaFBPR0YxQ3d1dVVpT1p0X0Ntc0FrUzgyaDNrY1BrT2x2SEtqb1NsQlE2Smk1R1BleDlVb211SVVPQnFlU2ZVV2gtSXBXdHdCME9udERzRUhtWXZmdzBhMnNkYkow0gHEAUFVX3lxTFA5UlZaS0dQR2x4dlR0NzU4Nl8wdjNKdkdqTTJMNGlpY3FXNzRBSEc2b3JPcDVYbngxakdBZXJDREV0ZnI3cmc1aVZWSVNSQzFXZ3ZaWlVhOFR4QVJ3b2pfMWdrdmhmTTh1QTBHdlR5ZW9PZFlaRlp0N3hJRFNIX3BpSFpEUmNCQ2phOTBhaTdoVUNCMTZJWXBfaWkzSXJIN1NsSE9zMFg4bGFDSDdFV09sUFFlWmt3clVfTFNsMjR4Z0djVUw?oc=5",
    "fuente": "El Periódico",
    "fecha": "2026-12-29T13:26:14+00:00",
    "partido": "SALF"
-  },
-  {
-   "titulo": "Colau evita el choque con Rufián y le pide aplicar lo que escribe en su libro para \"derrotar al fascismo\"",
-   "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdW8wTzZxSjhYa1dhWm91SGdaSFhidFA5d1kxRVl2N3NRbW91R29sNFNzTEdzYUIzOGJkRW0tR0dYMXduQThYOXFKa0R5NE5GR1lkSENWaVIwU0pJR0F6UW04RXJKemphaTlidTBMd000aXpOZzZ6UmIycWJ1Zy1TM1NOZ2xUMUlHZk53NFVOMjM5OEpMNV8wQmxBenh2c214b1NsUE9kRnBIWGZlWVZQcHA2MVhpZWfSAbwBQVVfeXFMTm1KWTBHVWlROVFKdzdQVEVPSWFkaHYwelQ0Zmp4TUFidXlLQVhmM2hfekdHRzV5V3ZjcHJYMUtBRGRIcG50UHF3MFJTY0FIWHFpNnRJa2FaMllWcEZjWWExUkFYSllnR2hGOWJmTmVGMG5LRUtXUFl6NVRTSjFIak5EMEw2bWhlWWFlRkdTYVktbFlCbnkyYnV0dzRFZmNiTG84N0plVGt0YTZHNklRdjdzZjRmX1hJVzd5SHo?oc=5",
-   "fuente": "elDiario.es",
-   "fecha": "2026-12-29T09:58:53+00:00",
-   "partido": "ERC"
   }
  ],
  "medios": [
